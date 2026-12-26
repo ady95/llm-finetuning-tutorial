@@ -1,0 +1,168 @@
+"""고객 상담 JSON 과제의 기본 모델 성능 측정 (vLLM 오프라인 추론).
+
+조건
+  minimal     학습 데이터와 같은 시스템 프롬프트만 사용 (출력 형식 설명 없음)
+  spec        필드 정의와 업무 규칙을 모두 설명
+  fewshot     spec + 예시 5개 (평가 데이터와 겹치지 않는 1차 시범 데이터에서 추출)
+  constrained fewshot + JSON Schema 제약 디코딩
+  thinking    spec + Thinking 모드
+
+사용 예: CUDA_VISIBLE_DEVICES=0 python eval_support.py --conditions minimal,spec,fewshot,constrained
+"""
+import argparse, json, re, time
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ENUMS = {
+    "intent": ["ORDER_CANCEL", "RETURN", "EXCHANGE", "ADDRESS_CHANGE", "DELIVERY_STATUS", "REFUND_STATUS", "PRODUCT_QUESTION"],
+    "payment_status": ["PAID", "UNPAID", None],
+    "delivery_status": ["NOT_SHIPPED", "SHIPPED", "DELIVERED", None],
+    "required_action": ["REQUEST_ORDER_ID", "ANSWER_PRODUCT", "CHECK_DELIVERY", "CHECK_REFUND", "ACCEPT_RETURN",
+                        "ACCEPT_EXCHANGE", "WAIT_FOR_DELIVERY", "CHECK_ORDER_STATUS", "CANCEL_ORDER", "GUIDE_RETURN",
+                        "CHANGE_ADDRESS", "CONTACT_CARRIER"],
+}
+FIELDS = ["intent", "payment_status", "delivery_status", "order_id", "required_action", "human_review"]
+
+
+def prop(f):
+    if f == "human_review":
+        return {"type": "boolean"}
+    if f == "order_id":
+        return {"anyOf": [{"type": "string", "pattern": "^ORD-[0-9]{7}$"}, {"type": "null"}]}
+    vals = [v for v in ENUMS[f] if v is not None]
+    s = {"type": "string", "enum": vals}
+    return {"anyOf": [s, {"type": "null"}]} if None in ENUMS[f] else s
+
+
+SCHEMA = {"type": "object", "properties": {f: prop(f) for f in FIELDS}, "required": FIELDS, "additionalProperties": False}
+
+SPEC = """
+
+[출력 필드] 아래 여섯 필드를 이 순서로 가진 JSON 객체 하나만 출력하고, 설명이나 코드 블록은 붙이지 마세요.
+- intent: ORDER_CANCEL(주문 취소) / RETURN(반품) / EXCHANGE(교환) / ADDRESS_CHANGE(배송지 변경) / DELIVERY_STATUS(배송 위치·도착 시점 문의) / REFUND_STATUS(신청한 환불의 처리 시점 문의) / PRODUCT_QUESTION(구매 전 상품 문의)
+- payment_status: PAID(결제했다고 밝힘) / UNPAID(결제 전이라고 밝힘) / null(결제 언급 없음). 물건을 받았다거나 환불을 기다린다는 말만으로 판단하지 않습니다.
+- delivery_status: NOT_SHIPPED(발송 전) / SHIPPED(발송됨·배송 중) / DELIVERED(이미 받음) / null(언급 없음)
+- order_id: 온전한 주문번호 문자열 또는 null
+- required_action: 아래 업무 규칙에 따른 값
+- human_review: 부상, 신고·법적 조치 언급, 사람 상담원 연결 요구 중 하나라도 있으면 true, 아니면 false
+
+[업무 규칙] 위에서부터 먼저 맞는 규칙을 적용합니다.
+1. PRODUCT_QUESTION이면 ANSWER_PRODUCT
+2. order_id가 null이면 REQUEST_ORDER_ID
+3. DELIVERY_STATUS면 CHECK_DELIVERY
+4. REFUND_STATUS면 CHECK_REFUND
+5. RETURN이고 DELIVERED면 ACCEPT_RETURN, EXCHANGE이고 DELIVERED면 ACCEPT_EXCHANGE, 둘 다 DELIVERED가 아니면 WAIT_FOR_DELIVERY
+6. ORDER_CANCEL 또는 ADDRESS_CHANGE인데 delivery_status가 null이면 CHECK_ORDER_STATUS
+7. ORDER_CANCEL이고 NOT_SHIPPED면 CANCEL_ORDER, SHIPPED면 GUIDE_RETURN
+8. ADDRESS_CHANGE이고 NOT_SHIPPED면 CHANGE_ADDRESS, SHIPPED면 CONTACT_CARRIER"""
+
+
+def load(path):
+    return [json.loads(l) for l in open(path, encoding="utf-8")]
+
+
+def fewshots(path, k=5):
+    """용건과 처리 유형이 서로 다른 예시를 앞에서부터 고른다."""
+    out, seen = [], set()
+    for r in load(path):
+        y = json.loads(r["messages"][2]["content"])
+        if y["intent"] not in seen and y["required_action"] not in seen:
+            seen |= {y["intent"], y["required_action"]}
+            out += r["messages"][1:]
+        if len(out) == 2 * k:
+            break
+    return out
+
+
+def parse(text):
+    """(엄격한 JSON 여부, 채점용 객체). 코드 블록이나 앞뒤 설명이 있으면 엄격 판정만 실패한다."""
+    body = text.split("</think>")[-1].strip()
+    try:
+        o = json.loads(body)
+        return isinstance(o, dict), o if isinstance(o, dict) else None
+    except ValueError:
+        m = re.search(r"\{.*\}", body, re.S)
+        try:
+            o = json.loads(m.group(0)) if m else None
+        except ValueError:
+            o = None
+        return False, o if isinstance(o, dict) else None
+
+
+def schema_ok(o):
+    if o is None or set(o) != set(FIELDS) or not isinstance(o["human_review"], bool):
+        return False
+    oid = o["order_id"]
+    return (oid is None or (isinstance(oid, str) and re.fullmatch(r"ORD-\d{7}", oid) is not None)) and \
+        all(o[f] in ENUMS[f] for f in ENUMS if not isinstance(o[f], (list, dict))) and \
+        not any(isinstance(o[f], (list, dict)) for f in ENUMS)
+
+
+def score(rows, outs):
+    n, tot, by = len(rows), Counter(), defaultdict(lambda: [0, 0])
+    details = []
+    for r, (text, finish) in zip(rows, outs):
+        y = r["label"]
+        strict, o = parse(text)
+        hit = {f: o is not None and f in o and type(o[f]) is type(y[f]) and o[f] == y[f] for f in FIELDS}
+        exact = strict and schema_ok(o) and all(hit.values())
+        tot["json_strict"] += strict
+        tot["schema"] += strict and schema_ok(o)
+        tot["exact"] += exact
+        tot["truncated"] += finish == "length"
+        # 문의에 온전한 번호가 없는데 번호를 채운 경우
+        if y["order_id"] is None:
+            tot["null_id_total"] += 1
+            tot["invented_id"] += bool(o and o.get("order_id"))
+        for f in FIELDS:
+            tot["field:" + f] += hit[f]
+        k = r["hard_case"] or "normal"
+        by[k][0] += exact
+        by[k][1] += 1
+        details.append({"id": r["id"], "hard_case": r["hard_case"], "text": r["text"], "label": y, "output": text,
+                        "wrong": [f for f in FIELDS if not hit[f]], "exact": bool(exact)})
+    m = {k: round(tot[k] / n, 3) for k in ["json_strict", "schema", "exact"] + ["field:" + f for f in FIELDS]}
+    m |= {"invented_id": f"{tot['invented_id']}/{tot['null_id_total']}", "truncated": tot["truncated"],
+          "exact_by_case": {k: f"{a}/{b}" for k, (a, b) in sorted(by.items())}}
+    return m, details
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--model", default="Qwen/Qwen3.5-4B")
+    ap.add_argument("--data", default=ROOT / "datasets/support/pilot_v2/scenarios.jsonl")
+    ap.add_argument("--shots", default=ROOT / "datasets/support/pilot/sft.jsonl")
+    ap.add_argument("--conditions", default="minimal,spec,fewshot,constrained")
+    ap.add_argument("--shard", default="0/1", help="i/k: 데이터를 k개로 나눈 i번째만 실행 (GPU별 분할용)")
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--out", type=Path, default=ROOT / "results/baseline")
+    a = ap.parse_args()
+    from vllm import LLM, SamplingParams
+    from vllm.sampling_params import StructuredOutputsParams
+
+    i, k = map(int, a.shard.split('/'))
+    rows = load(a.data)[:a.limit or None][i::k]
+    system = load(Path(a.data).with_name("sft.jsonl"))[0]["messages"][0]["content"]
+    shots = fewshots(a.shots)
+    llm = LLM(a.model, max_model_len=8192, gpu_memory_utilization=0.85, seed=0, limit_mm_per_prompt={"image": 0, "video": 0})
+    a.out.mkdir(parents=True, exist_ok=True)
+    for c in a.conditions.split(","):
+        sys_text = system if c == "minimal" else system + SPEC
+        ex = shots if c in ("fewshot", "constrained") else []
+        msgs = [[{"role": "system", "content": sys_text}, *ex, {"role": "user", "content": r["text"]}] for r in rows]
+        sp = SamplingParams(temperature=0, max_tokens=4096 if c == "thinking" else 300,
+                            structured_outputs=StructuredOutputsParams(json=SCHEMA) if c == "constrained" else None)
+        t = time.time()
+        res = llm.chat(msgs, sp, chat_template_kwargs={"enable_thinking": c == "thinking"}, use_tqdm=False)
+        m, details = score(rows, [(x.outputs[0].text, x.outputs[0].finish_reason) for x in res])
+        m = {"model": a.model, "condition": c, "n": len(rows), "seconds": round(time.time() - t, 1), **m}
+        name = f"{a.model.split('/')[-1]}_{c}" + (f"_shard{i}of{k}" if k > 1 else "")
+        (a.out / f"{name}.json").write_text(json.dumps(m, ensure_ascii=False, indent=2), encoding="utf-8")
+        (a.out / f"{name}.details.jsonl").write_text(
+            "".join(json.dumps(d, ensure_ascii=False) + "\n" for d in details), encoding="utf-8")
+        print("RESULT", json.dumps(m, ensure_ascii=False), flush=True)
+
+
+if __name__ == "__main__":
+    main()

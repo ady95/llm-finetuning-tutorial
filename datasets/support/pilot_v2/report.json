@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.1-terra",
+  "check_model": "gpt-6.2-sol",
+  "seed": 43,
+  "requested": 200,
+  "kept": 193,
+  "problems": {
+    "mismatch:intent": 1,
+    "mismatch:delivery_status": 3,
+    "mismatch:human_review": 1,
+    "mismatch:payment_status": 2
+  },
+  "seconds": 68.9,
+  "text_len_min_median_max": [
+    27,
+    92,
+    192
+  ],
+  "intent": {
+    "EXCHANGE": 25,
+    "ADDRESS_CHANGE": 47,
+    "RETURN": 29,
+    "REFUND_STATUS": 20,
+    "PRODUCT_QUESTION": 13,
+    "ORDER_CANCEL": 38,
+    "DELIVERY_STATUS": 21
+  },
+  "payment_status": {
+    "PAID": 78,
+    "None": 95,
+    "UNPAID": 20
+  },
+  "delivery_status": {
+    "DELIVERED": 32,
+    "SHIPPED": 61,
+    "NOT_SHIPPED": 46,
+    "None": 54
+  },
+  "required_action": {
+    "ACCEPT_EXCHANGE": 12,
+    "CONTACT_CARRIER": 13,
+    "CHANGE_ADDRESS": 14,
+    "ACCEPT_RETURN": 14,
+    "WAIT_FOR_DELIVERY": 14,
+    "CHECK_REFUND": 14,
+    "CHECK_ORDER_STATUS": 14,
+    "ANSWER_PRODUCT": 13,
+    "REQUEST_ORDER_ID": 45,
+    "CANCEL_ORDER": 13,
+    "GUIDE_RETURN": 14,
+    "CHECK_DELIVERY": 13
+  },
+  "human_review": {
+    "False": 160,
+    "True": 33
+  },
+  "hard_case": {
+    "None": 109,
+    "two_intents": 34,
+    "revision": 31,
+    "partial_order_id": 19
+  }
+}

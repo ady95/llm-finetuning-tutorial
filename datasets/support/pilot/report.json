@@ -1,0 +1,55 @@
+{
+  "model": "gpt-6.1-terra",
+  "seed": 42,
+  "requested": 200,
+  "kept": 194,
+  "problems": {
+    "order_id_text": 4,
+    "mismatch:order_id": 4,
+    "mismatch:intent": 2
+  },
+  "seconds": 64.3,
+  "text_len_min_median_max": [
+    19,
+    62,
+    209
+  ],
+  "intent": {
+    "ADDRESS_CHANGE": 29,
+    "DELIVERY_STATUS": 25,
+    "PRODUCT_QUESTION": 28,
+    "EXCHANGE": 29,
+    "RETURN": 28,
+    "REFUND_STATUS": 26,
+    "ORDER_CANCEL": 29
+  },
+  "payment_status": {
+    "UNPAID": 14,
+    "PAID": 77,
+    "None": 103
+  },
+  "delivery_status": {
+    "None": 79,
+    "SHIPPED": 52,
+    "DELIVERED": 32,
+    "NOT_SHIPPED": 31
+  },
+  "required_action": {
+    "REQUEST_ORDER_ID": 78,
+    "ANSWER_PRODUCT": 28,
+    "WAIT_FOR_DELIVERY": 12,
+    "ACCEPT_EXCHANGE": 7,
+    "CHANGE_ADDRESS": 5,
+    "CHECK_ORDER_STATUS": 11,
+    "CHECK_REFUND": 15,
+    "ACCEPT_RETURN": 11,
+    "GUIDE_RETURN": 5,
+    "CHECK_DELIVERY": 12,
+    "CONTACT_CARRIER": 7,
+    "CANCEL_ORDER": 3
+  },
+  "human_review": {
+    "False": 176,
+    "True": 18
+  }
+}

@@ -1,0 +1,70 @@
+# llm-finetuning-tutorial
+
+위키독스 책 《LLM 파인튜닝 따라하기》의 예제코드입니다. 가상 쇼핑몰의 고객 문의를 여섯 필드의 JSON으로 바꾸는 과제로 데이터 생성, 학습, 평가를 실행합니다.
+
+## 환경
+
+Ubuntu 22.04, RTX 3090 24GB × 2, Python 3.12에서 실행했습니다. 학습과 평가는 GPU 한 장으로도 됩니다.
+
+```bash
+uv sync --frozen
+```
+
+주요 버전: PyTorch 2.14.0, Transformers 5.27.1, TRL 1.20.0, PEFT 0.22.0, vLLM 0.36.0 (전체는 `uv.lock`)
+
+## 구성
+
+| 경로 | 내용 | 책 |
+|---|---|---|
+| `scripts/generate_support_data.py` | 합성 데이터 생성과 자동 검증 | 03-5, 03-6 |
+| `training/train_lora.py` | LoRA SFT | 04-2, 04-4 |
+| `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
+| `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
+| `datasets/support/train_v1` | 학습 데이터 1,029건 | |
+| `datasets/support/pilot_v2` | **평가 데이터 193건. 학습에 쓰지 않습니다** | |
+| `datasets/support/pilot` | 1차 시범 데이터 194건. Few-shot 예시용 | |
+| `results/` | 실측 결과 | |
+
+## 실행
+
+```bash
+# 1. 기본 모델 평가
+CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_support.py
+
+# 2. LoRA 학습 (1,000건, 약 5분, 최대 VRAM 약 15GB)
+CUDA_VISIBLE_DEVICES=0 uv run python training/train_lora.py \
+  --data datasets/support/train_v1/sft.jsonl --out outputs/lora-r16-n1000
+
+# 3. 학습한 모델 평가
+CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_support.py \
+  --model outputs/lora-r16-n1000/merged --conditions minimal --out results/my-run
+
+# 4. 데이터 양 비교
+bash scripts/run_data_size.sh 0 "epochs3-n100:100:" "steps375-n100:100:--max-steps 375"
+```
+
+데이터를 새로 만들려면 `openai` 패키지를 추가로 설치하고 `OPENAI_API_KEY`, `OPENAI_MODEL` 환경 변수를 설정합니다. 교사 모델의 이용 약관을 먼저 확인하세요.
+
+## 실측 결과 (2026-12-26)
+
+Qwen3.5-4B, 평가 데이터 193건에서 여섯 필드를 모두 맞힌 비율입니다. 조건마다 한 번씩 실행했습니다.
+
+| 기본 모델 | 정답률 |
+|---|---|
+| 짧은 프롬프트 | 0% |
+| 규칙 설명 | 53.4% |
+| 규칙 설명 + 예시 5개 | 60.1% |
+| 규칙 설명 + 예시 5개 + 제약 디코딩 | 59.1% |
+
+| 학습 데이터 (짧은 프롬프트) | 3에폭 | 375스텝 |
+|---|---|---|
+| 50건 | 47.7% | 64.8% |
+| 100건 | 69.4% | 82.9% |
+| 500건 | 97.4% | 95.9% |
+| 1,000건 | 95.9% | 95.9% |
+
+학습 데이터와 평가 데이터를 같은 생성기로 만들었고, 평가 데이터를 사람이 모두 검수하지는 않았습니다. 다른 업무에서도 같은 건수로 충분하다는 뜻은 아닙니다.
+
+## 데이터
+
+모두 가상 쇼핑몰을 가정한 합성 데이터이며 실제 고객 정보는 없습니다. 정답은 코드의 업무 규칙이 정하고, 문의 문장은 OpenAI 모델로 생성했습니다.
