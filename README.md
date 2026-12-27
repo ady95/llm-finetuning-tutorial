@@ -41,6 +41,7 @@ uv sync --frozen
 | `evaluation/eval_policy.py` | 외운 규정을 여섯 가지 방식으로 시험 | 06-1 ~ 06-3 |
 | `evaluation/eval_rag.py` | 프롬프트, RAG, 파인튜닝 비교 | 06-4 |
 | `scripts/collect_preferences.py`, `scripts/check_pairs.py` | 모델의 실제 오류로 선호 데이터를 만들고 점검 | 07-2 |
+| `training/rewards.py`, `tests/test_rewards.py` | 보상함수와 학습 전 시험 (GPU 없이 실행) | 08-3 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `evaluation/eval_adapter.py` | 어댑터를 합치지 않고 평가 | 04-3 |
