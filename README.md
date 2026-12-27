@@ -20,6 +20,7 @@ uv sync --frozen
 | `training/train_lora.py` | LoRA SFT | 04-2, 04-4 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
+| `evaluation/eval_template.py` | 학습 때와 다른 프롬프트 형식으로 평가 | 03-4 |
 | `training/merge_adapter.py` | 저장한 어댑터를 기본 모델에 합치기 | 05-6 |
 | `scripts/summarize_json_style.py` | 정답 JSON의 표기 방식 비교 집계 | 05-2 |
 | `scripts/segment_loss.py`, `scripts/stop_probability.py` | 구간별 손실과 종료 토큰 확률 측정 | 05-3 |

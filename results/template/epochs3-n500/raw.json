@@ -1,0 +1,22 @@
+{
+  "condition": "raw",
+  "n": 193,
+  "mean_output_tokens": 983.7,
+  "json_strict": 0.098,
+  "schema": 0.098,
+  "exact": 0.098,
+  "field:intent": 0.109,
+  "field:payment_status": 0.109,
+  "field:delivery_status": 0.109,
+  "field:order_id": 0.109,
+  "field:required_action": 0.109,
+  "field:human_review": 0.109,
+  "invented_id": "0/58",
+  "truncated": 169,
+  "exact_by_case": {
+    "normal": "17/109",
+    "partial_order_id": "0/19",
+    "revision": "1/31",
+    "two_intents": "1/34"
+  }
+}

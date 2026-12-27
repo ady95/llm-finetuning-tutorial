@@ -1,0 +1,22 @@
+{
+  "condition": "nosystem",
+  "n": 193,
+  "mean_output_tokens": 285.5,
+  "json_strict": 0.0,
+  "schema": 0.0,
+  "exact": 0.0,
+  "field:intent": 0.0,
+  "field:payment_status": 0.0,
+  "field:delivery_status": 0.0,
+  "field:order_id": 0.0,
+  "field:required_action": 0.0,
+  "field:human_review": 0.0,
+  "invented_id": "0/58",
+  "truncated": 8,
+  "exact_by_case": {
+    "normal": "0/109",
+    "partial_order_id": "0/19",
+    "revision": "0/31",
+    "two_intents": "0/34"
+  }
+}
