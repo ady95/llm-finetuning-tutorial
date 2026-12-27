@@ -1,0 +1,24 @@
+{
+  "model": "outputs/lora-hparams/lr1e-3-n500-s1/merged",
+  "condition": "minimal",
+  "n": 193,
+  "seconds": 7.0,
+  "json_strict": 1.0,
+  "schema": 0.995,
+  "exact": 0.876,
+  "field:intent": 0.943,
+  "field:payment_status": 0.943,
+  "field:delivery_status": 0.974,
+  "field:order_id": 0.99,
+  "field:required_action": 0.938,
+  "field:human_review": 0.995,
+  "invented_id": "0/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "96/109",
+    "partial_order_id": "18/19",
+    "revision": "26/31",
+    "two_intents": "29/34"
+  },
+  "mean_output_tokens": 41.7
+}
