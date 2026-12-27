@@ -1,0 +1,325 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "data": "datasets/policy/train/cpt-d1.jsonl",
+  "out": "outputs/policy/cpt-d1-s2",
+  "epochs": 60.0,
+  "batch": 8,
+  "lr": 0.0002,
+  "rank": 16,
+  "seed": 44,
+  "n": 40,
+  "steps": 300,
+  "train_seconds": 131.0,
+  "peak_vram_gb": 12.48,
+  "log": [
+    {
+      "loss": 2.6782751083374023,
+      "grad_norm": 2.4593677520751953,
+      "learning_rate": 9e-05,
+      "entropy": 2.7737308979034423,
+      "mean_token_accuracy": 0.46264701783657075,
+      "num_tokens": 5262.0,
+      "epoch": 2.0,
+      "step": 10
+    },
+    {
+      "loss": 0.9196816444396972,
+      "grad_norm": 2.1672775745391846,
+      "learning_rate": 0.00019,
+      "entropy": 1.0557189643383027,
+      "mean_token_accuracy": 0.7288049697875977,
+      "num_tokens": 10524.0,
+      "epoch": 4.0,
+      "step": 20
+    },
+    {
+      "loss": 0.5366589069366455,
+      "grad_norm": 1.0709483623504639,
+      "learning_rate": 0.00019949058745487522,
+      "entropy": 0.5479015231132507,
+      "mean_token_accuracy": 0.802928352355957,
+      "num_tokens": 15786.0,
+      "epoch": 6.0,
+      "step": 30
+    },
+    {
+      "loss": 0.4522253513336182,
+      "grad_norm": 0.9176754951477051,
+      "learning_rate": 0.00019773631737125192,
+      "entropy": 0.46645836532115936,
+      "mean_token_accuracy": 0.8282025158405304,
+      "num_tokens": 21048.0,
+      "epoch": 8.0,
+      "step": 40
+    },
+    {
+      "loss": 0.3738889217376709,
+      "grad_norm": 1.5840210914611816,
+      "learning_rate": 0.0001947529563887529,
+      "entropy": 0.4107381582260132,
+      "mean_token_accuracy": 0.8629643678665161,
+      "num_tokens": 26310.0,
+      "epoch": 10.0,
+      "step": 50
+    },
+    {
+      "loss": 0.28455002307891847,
+      "grad_norm": 2.6972992420196533,
+      "learning_rate": 0.00019057802200271942,
+      "entropy": 0.32540402710437777,
+      "mean_token_accuracy": 0.8983177244663239,
+      "num_tokens": 31572.0,
+      "epoch": 12.0,
+      "step": 60
+    },
+    {
+      "loss": 0.162017297744751,
+      "grad_norm": 2.124030113220215,
+      "learning_rate": 0.00018526401643540922,
+      "entropy": 0.2120169460773468,
+      "mean_token_accuracy": 0.9454565167427063,
+      "num_tokens": 36834.0,
+      "epoch": 14.0,
+      "step": 70
+    },
+    {
+      "loss": 0.07629640698432923,
+      "grad_norm": 1.6180038452148438,
+      "learning_rate": 0.00017887776639008914,
+      "entropy": 0.11430865526199341,
+      "mean_token_accuracy": 0.9785868167877197,
+      "num_tokens": 42096.0,
+      "epoch": 16.0,
+      "step": 80
+    },
+    {
+      "loss": 0.040267843008041385,
+      "grad_norm": 2.2630648612976074,
+      "learning_rate": 0.00017149958266646754,
+      "entropy": 0.06892506703734398,
+      "mean_token_accuracy": 0.9886257231235505,
+      "num_tokens": 47358.0,
+      "epoch": 18.0,
+      "step": 90
+    },
+    {
+      "loss": 0.023712864518165587,
+      "grad_norm": 1.8240299224853516,
+      "learning_rate": 0.00016322225020579099,
+      "entropy": 0.04564706385135651,
+      "mean_token_accuracy": 0.9946042835712433,
+      "num_tokens": 52620.0,
+      "epoch": 20.0,
+      "step": 100
+    },
+    {
+      "loss": 0.020604461431503296,
+      "grad_norm": 1.2221320867538452,
+      "learning_rate": 0.00015414986126637258,
+      "entropy": 0.03883292656391859,
+      "mean_token_accuracy": 0.9957416892051697,
+      "num_tokens": 57882.0,
+      "epoch": 22.0,
+      "step": 110
+    },
+    {
+      "loss": 0.012259474396705628,
+      "grad_norm": 0.27094343304634094,
+      "learning_rate": 0.00014439650640304822,
+      "entropy": 0.029516220837831498,
+      "mean_token_accuracy": 0.9968877613544465,
+      "num_tokens": 63144.0,
+      "epoch": 24.0,
+      "step": 120
+    },
+    {
+      "loss": 0.004413760453462601,
+      "grad_norm": 0.14884310960769653,
+      "learning_rate": 0.0001340848397122525,
+      "entropy": 0.018759432528167964,
+      "mean_token_accuracy": 0.9992246150970459,
+      "num_tokens": 68406.0,
+      "epoch": 26.0,
+      "step": 130
+    },
+    {
+      "loss": 0.0032341349869966507,
+      "grad_norm": 0.026661710813641548,
+      "learning_rate": 0.00012334453638559057,
+      "entropy": 0.011445530503988267,
+      "mean_token_accuracy": 0.9992341995239258,
+      "num_tokens": 73668.0,
+      "epoch": 28.0,
+      "step": 140
+    },
+    {
+      "loss": 0.0067770034074783325,
+      "grad_norm": 1.3526153564453125,
+      "learning_rate": 0.0001123106619690643,
+      "entropy": 0.01020171563141048,
+      "mean_token_accuracy": 0.998451155424118,
+      "num_tokens": 78930.0,
+      "epoch": 30.0,
+      "step": 150
+    },
+    {
+      "loss": 0.0035247884690761564,
+      "grad_norm": 0.37038883566856384,
+      "learning_rate": 0.0001011219738354646,
+      "entropy": 0.00976276621222496,
+      "mean_token_accuracy": 0.998088151216507,
+      "num_tokens": 84192.0,
+      "epoch": 32.0,
+      "step": 160
+    },
+    {
+      "loss": 0.0037709694355726243,
+      "grad_norm": 0.12106577306985855,
+      "learning_rate": 8.991917622989956e-05,
+      "entropy": 0.009013238688930869,
+      "mean_token_accuracy": 0.9988423168659211,
+      "num_tokens": 89454.0,
+      "epoch": 34.0,
+      "step": 170
+    },
+    {
+      "loss": 0.0026135582476854323,
+      "grad_norm": 0.16618722677230835,
+      "learning_rate": 7.884315083227373e-05,
+      "entropy": 0.008431061636656523,
+      "mean_token_accuracy": 0.9990330576896668,
+      "num_tokens": 94716.0,
+      "epoch": 36.0,
+      "step": 180
+    },
+    {
+      "loss": 0.002164325676858425,
+      "grad_norm": 0.1326334923505783,
+      "learning_rate": 6.803318508842187e-05,
+      "entropy": 0.006526602292433381,
+      "mean_token_accuracy": 0.99884934425354,
+      "num_tokens": 99978.0,
+      "epoch": 38.0,
+      "step": 190
+    },
+    {
+      "loss": 0.0019446345046162604,
+      "grad_norm": 0.011056557297706604,
+      "learning_rate": 5.762522058966113e-05,
+      "entropy": 0.00599353676661849,
+      "mean_token_accuracy": 0.9992198586463928,
+      "num_tokens": 105240.0,
+      "epoch": 40.0,
+      "step": 200
+    },
+    {
+      "loss": 0.0016739489510655403,
+      "grad_norm": 0.11749403178691864,
+      "learning_rate": 4.7750143528405126e-05,
+      "entropy": 0.005643985141068697,
+      "mean_token_accuracy": 0.9990368783473969,
+      "num_tokens": 110502.0,
+      "epoch": 42.0,
+      "step": 210
+    },
+    {
+      "loss": 0.0015924502164125442,
+      "grad_norm": 0.0064781298860907555,
+      "learning_rate": 3.853213872835228e-05,
+      "entropy": 0.005344973527826369,
+      "mean_token_accuracy": 0.9990415692329406,
+      "num_tokens": 115764.0,
+      "epoch": 44.0,
+      "step": 220
+    },
+    {
+      "loss": 0.0015030480921268464,
+      "grad_norm": 0.005557074677199125,
+      "learning_rate": 3.008712794827426e-05,
+      "entropy": 0.005146773275919258,
+      "mean_token_accuracy": 0.999224579334259,
+      "num_tokens": 121026.0,
+      "epoch": 46.0,
+      "step": 230
+    },
+    {
+      "loss": 0.0015069126151502133,
+      "grad_norm": 0.09033490717411041,
+      "learning_rate": 2.2521312098639914e-05,
+      "entropy": 0.004972872324287891,
+      "mean_token_accuracy": 0.9994248807430267,
+      "num_tokens": 126288.0,
+      "epoch": 48.0,
+      "step": 240
+    },
+    {
+      "loss": 0.0015180612914264201,
+      "grad_norm": 0.005472423974424601,
+      "learning_rate": 1.5929835703546993e-05,
+      "entropy": 0.004867151472717523,
+      "mean_token_accuracy": 0.9988366007804871,
+      "num_tokens": 131550.0,
+      "epoch": 50.0,
+      "step": 250
+    },
+    {
+      "loss": 0.0014316360466182232,
+      "grad_norm": 0.08612313121557236,
+      "learning_rate": 1.0395590403127486e-05,
+      "entropy": 0.004805451259016991,
+      "mean_token_accuracy": 0.9992277264595032,
+      "num_tokens": 136812.0,
+      "epoch": 52.0,
+      "step": 260
+    },
+    {
+      "loss": 0.0015014445409178734,
+      "grad_norm": 0.0866580456495285,
+      "learning_rate": 5.988172543078097e-06,
+      "entropy": 0.004783069877885282,
+      "mean_token_accuracy": 0.9992343842983246,
+      "num_tokens": 142074.0,
+      "epoch": 54.0,
+      "step": 270
+    },
+    {
+      "loss": 0.0014315297827124595,
+      "grad_norm": 0.12718431651592255,
+      "learning_rate": 2.7630079602323442e-06,
+      "entropy": 0.004773105471394956,
+      "mean_token_accuracy": 0.9992186427116394,
+      "num_tokens": 147336.0,
+      "epoch": 56.0,
+      "step": 280
+    },
+    {
+      "loss": 0.0014185463078320026,
+      "grad_norm": 0.004085299093276262,
+      "learning_rate": 7.606549705035937e-07,
+      "entropy": 0.004775623208843172,
+      "mean_token_accuracy": 0.9994188964366912,
+      "num_tokens": 152598.0,
+      "epoch": 58.0,
+      "step": 290
+    },
+    {
+      "loss": 0.0014425648376345634,
+      "grad_norm": 0.005412135738879442,
+      "learning_rate": 6.294324529942941e-09,
+      "entropy": 0.004744527395814657,
+      "mean_token_accuracy": 0.9990314543247223,
+      "num_tokens": 157860.0,
+      "epoch": 60.0,
+      "step": 300
+    },
+    {
+      "train_runtime": 130.7239,
+      "train_samples_per_second": 18.359,
+      "train_steps_per_second": 2.295,
+      "total_flos": 3986158655815680.0,
+      "train_loss": 0.18746338739370305,
+      "epoch": 60.0,
+      "step": 300
+    }
+  ]
+}

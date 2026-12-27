@@ -35,6 +35,11 @@ uv sync --frozen
 | `scripts/tool_defs.py` | 가상 도구 정의와 도구 호출 채점 함수 | 05-5 |
 | `scripts/generate_tool_data.py`, `evaluation/eval_tools.py`, `scripts/summarize_tools.py` | 도구 호출 데이터 생성, 평가, 집계 | 05-5 |
 | `datasets/tools` | 도구 호출 학습 394건, 시험 200건, 학습에 없던 도구 시험 60건 | 05-5 |
+| `scripts/generate_policy_data.py`, `scripts/build_policy_sets.py`, `scripts/build_policy_extra.py` | 가상 가게 규정과 학습 파일, 시험 문제 생성 | 06-1 ~ 06-4 |
+| `datasets/policy` | 가상 규정 200개, 문서 400건, 규정이 바뀐 뒤의 문서와 시험 | 06-1 ~ 06-4 |
+| `training/train_cpt.py` | 원문만 읽히는 추가 사전학습. `--full`은 전체 학습 | 06-2, 06-3 |
+| `evaluation/eval_policy.py` | 외운 규정을 여섯 가지 방식으로 시험 | 06-1 ~ 06-3 |
+| `evaluation/eval_rag.py` | 프롬프트, RAG, 파인튜닝 비교 | 06-4 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `evaluation/eval_adapter.py` | 어댑터를 합치지 않고 평가 | 04-3 |

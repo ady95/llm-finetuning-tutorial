@@ -1,0 +1,37 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "context": "rag",
+  "version": 2,
+  "shots": false,
+  "prompt_tokens": 265,
+  "score": {
+    "all": 89.2,
+    "apply": 68.8,
+    "apply:changed": 70.0,
+    "apply:same": 67.5,
+    "compare": 80.8,
+    "compare:changed": 82.2,
+    "compare:same": 76.9,
+    "new": 94.0,
+    "new:answers_old": 0.0,
+    "new:changed": 92.0,
+    "new:same": 96.0,
+    "retrieved": 93.6,
+    "unknown": 100.0
+  },
+  "n": {
+    "all": 629,
+    "apply": 80,
+    "apply:changed": 40,
+    "apply:same": 40,
+    "compare": 99,
+    "compare:changed": 73,
+    "compare:same": 26,
+    "new": 400,
+    "new:answers_old": 200,
+    "new:changed": 200,
+    "new:same": 200,
+    "retrieved": 579,
+    "unknown": 50
+  }
+}

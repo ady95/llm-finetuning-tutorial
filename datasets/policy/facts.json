@@ -1,0 +1,322 @@
+[
+ {
+  "item": "운동화",
+  "return_days": 43,
+  "return_fee": 3400,
+  "warranty": 33,
+  "inspect": 70,
+  "desk": 406
+ },
+ {
+  "item": "커튼",
+  "return_days": 10,
+  "return_fee": 3200,
+  "warranty": 22,
+  "inspect": 68,
+  "desk": 962
+ },
+ {
+  "item": "전기포트",
+  "return_days": 4,
+  "return_fee": 6900,
+  "warranty": 61,
+  "inspect": 16,
+  "desk": 755
+ },
+ {
+  "item": "책상",
+  "return_days": 50,
+  "return_fee": 3300,
+  "warranty": 50,
+  "inspect": 11,
+  "desk": 620
+ },
+ {
+  "item": "이불",
+  "return_days": 20,
+  "return_fee": 6600,
+  "warranty": 36,
+  "inspect": 19,
+  "desk": 724
+ },
+ {
+  "item": "헤드폰",
+  "return_days": 18,
+  "return_fee": 6500,
+  "warranty": 67,
+  "inspect": 24,
+  "desk": 304
+ },
+ {
+  "item": "화분",
+  "return_days": 17,
+  "return_fee": 5400,
+  "warranty": 42,
+  "inspect": 85,
+  "desk": 257
+ },
+ {
+  "item": "자전거",
+  "return_days": 11,
+  "return_fee": 2600,
+  "warranty": 46,
+  "inspect": 25,
+  "desk": 483
+ },
+ {
+  "item": "텀블러",
+  "return_days": 56,
+  "return_fee": 7900,
+  "warranty": 37,
+  "inspect": 59,
+  "desk": 881
+ },
+ {
+  "item": "우산",
+  "return_days": 9,
+  "return_fee": 8900,
+  "warranty": 16,
+  "inspect": 81,
+  "desk": 266
+ },
+ {
+  "item": "베개",
+  "return_days": 46,
+  "return_fee": 3600,
+  "warranty": 45,
+  "inspect": 13,
+  "desk": 653
+ },
+ {
+  "item": "선풍기",
+  "return_days": 37,
+  "return_fee": 9600,
+  "warranty": 68,
+  "inspect": 54,
+  "desk": 898
+ },
+ {
+  "item": "카메라",
+  "return_days": 8,
+  "return_fee": 3100,
+  "warranty": 55,
+  "inspect": 53,
+  "desk": 644
+ },
+ {
+  "item": "기타",
+  "return_days": 40,
+  "return_fee": 5800,
+  "warranty": 51,
+  "inspect": 86,
+  "desk": 101
+ },
+ {
+  "item": "텐트",
+  "return_days": 30,
+  "return_fee": 6700,
+  "warranty": 56,
+  "inspect": 64,
+  "desk": 714
+ },
+ {
+  "item": "가습기",
+  "return_days": 5,
+  "return_fee": 5700,
+  "warranty": 5,
+  "inspect": 72,
+  "desk": 432
+ },
+ {
+  "item": "손목시계",
+  "return_days": 57,
+  "return_fee": 9500,
+  "warranty": 60,
+  "inspect": 37,
+  "desk": 601
+ },
+ {
+  "item": "프라이팬",
+  "return_days": 47,
+  "return_fee": 9400,
+  "warranty": 4,
+  "inspect": 75,
+  "desk": 120
+ },
+ {
+  "item": "모니터",
+  "return_days": 16,
+  "return_fee": 2500,
+  "warranty": 58,
+  "inspect": 6,
+  "desk": 215
+ },
+ {
+  "item": "키보드",
+  "return_days": 53,
+  "return_fee": 2300,
+  "warranty": 27,
+  "inspect": 91,
+  "desk": 472
+ },
+ {
+  "item": "등산화",
+  "return_days": 35,
+  "return_fee": 6300,
+  "warranty": 19,
+  "inspect": 73,
+  "desk": 952
+ },
+ {
+  "item": "여행 가방",
+  "return_days": 59,
+  "return_fee": 3500,
+  "warranty": 6,
+  "inspect": 39,
+  "desk": 927
+ },
+ {
+  "item": "스탠드 조명",
+  "return_days": 15,
+  "return_fee": 7000,
+  "warranty": 15,
+  "inspect": 48,
+  "desk": 415
+ },
+ {
+  "item": "유모차",
+  "return_days": 29,
+  "return_fee": 3900,
+  "warranty": 38,
+  "inspect": 76,
+  "desk": 346
+ },
+ {
+  "item": "블렌더",
+  "return_days": 49,
+  "return_fee": 9100,
+  "warranty": 57,
+  "inspect": 42,
+  "desk": 160
+ },
+ {
+  "item": "소파",
+  "return_days": 31,
+  "return_fee": 7700,
+  "warranty": 47,
+  "inspect": 60,
+  "desk": 347
+ },
+ {
+  "item": "거울",
+  "return_days": 21,
+  "return_fee": 2700,
+  "warranty": 43,
+  "inspect": 88,
+  "desk": 681
+ },
+ {
+  "item": "안경테",
+  "return_days": 52,
+  "return_fee": 4500,
+  "warranty": 69,
+  "inspect": 63,
+  "desk": 181
+ },
+ {
+  "item": "캠핑 의자",
+  "return_days": 28,
+  "return_fee": 3800,
+  "warranty": 66,
+  "inspect": 5,
+  "desk": 188
+ },
+ {
+  "item": "토스터",
+  "return_days": 45,
+  "return_fee": 5000,
+  "warranty": 31,
+  "inspect": 66,
+  "desk": 850
+ },
+ {
+  "item": "러닝머신",
+  "return_days": 3,
+  "return_fee": 6100,
+  "warranty": 11,
+  "inspect": 51,
+  "desk": 598
+ },
+ {
+  "item": "청소기",
+  "return_days": 27,
+  "return_fee": 4400,
+  "warranty": 18,
+  "inspect": 61,
+  "desk": 936
+ },
+ {
+  "item": "책장",
+  "return_days": 42,
+  "return_fee": 8600,
+  "warranty": 10,
+  "inspect": 65,
+  "desk": 171
+ },
+ {
+  "item": "수영복",
+  "return_days": 25,
+  "return_fee": 8400,
+  "warranty": 17,
+  "inspect": 21,
+  "desk": 879
+ },
+ {
+  "item": "전동 칫솔",
+  "return_days": 41,
+  "return_fee": 4300,
+  "warranty": 62,
+  "inspect": 79,
+  "desk": 646
+ },
+ {
+  "item": "도자기 그릇",
+  "return_days": 13,
+  "return_fee": 9800,
+  "warranty": 29,
+  "inspect": 83,
+  "desk": 885
+ },
+ {
+  "item": "블루투스 스피커",
+  "return_days": 32,
+  "return_fee": 7600,
+  "warranty": 41,
+  "inspect": 93,
+  "desk": 229
+ },
+ {
+  "item": "겨울 외투",
+  "return_days": 7,
+  "return_fee": 8000,
+  "warranty": 13,
+  "inspect": 82,
+  "desk": 232
+ },
+ {
+  "item": "사무용 의자",
+  "return_days": 51,
+  "return_fee": 5900,
+  "warranty": 9,
+  "inspect": 92,
+  "desk": 776
+ },
+ {
+  "item": "공기청정기",
+  "return_days": 24,
+  "return_fee": 8100,
+  "warranty": 48,
+  "inspect": 45,
+  "desk": 587
+ }
+]

@@ -1,0 +1,43 @@
+{
+  "model": "outputs/policy/cpt-d1-s0/merged",
+  "docs": false,
+  "shots": 0,
+  "score": {
+    "apply": 52.5,
+    "apply:doc": 47.5,
+    "apply:qa": 57.5,
+    "compare": 31.0,
+    "compare:doc": 16.7,
+    "compare:mixed": 39.3,
+    "compare:qa": 23.1,
+    "new": 2.8,
+    "new:doc": 2.5,
+    "new:qa": 3.0,
+    "reverse": 0.0,
+    "reverse:doc": 0.0,
+    "reverse:qa": 0.0,
+    "seen": 1.0,
+    "seen:doc": 0.0,
+    "seen:qa": 2.0,
+    "unknown": 0.0
+  },
+  "n": {
+    "apply": 80,
+    "apply:doc": 40,
+    "apply:qa": 40,
+    "compare": 100,
+    "compare:doc": 18,
+    "compare:mixed": 56,
+    "compare:qa": 26,
+    "new": 400,
+    "new:doc": 200,
+    "new:qa": 200,
+    "reverse": 200,
+    "reverse:doc": 100,
+    "reverse:qa": 100,
+    "seen": 200,
+    "seen:doc": 100,
+    "seen:qa": 100,
+    "unknown": 50
+  }
+}

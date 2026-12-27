@@ -1,0 +1,37 @@
+{
+  "model": "outputs/policy/w20m-1",
+  "context": "rag",
+  "version": 2,
+  "shots": false,
+  "prompt_tokens": 265,
+  "score": {
+    "all": 54.1,
+    "apply": 0.0,
+    "apply:changed": 0.0,
+    "apply:same": 0.0,
+    "compare": 50.5,
+    "compare:changed": 57.5,
+    "compare:same": 30.8,
+    "new": 72.5,
+    "new:answers_old": 51.5,
+    "new:changed": 45.0,
+    "new:same": 100.0,
+    "retrieved": 93.6,
+    "unknown": 0.0
+  },
+  "n": {
+    "all": 629,
+    "apply": 80,
+    "apply:changed": 40,
+    "apply:same": 40,
+    "compare": 99,
+    "compare:changed": 73,
+    "compare:same": 26,
+    "new": 400,
+    "new:answers_old": 200,
+    "new:changed": 200,
+    "new:same": 200,
+    "retrieved": 579,
+    "unknown": 50
+  }
+}
