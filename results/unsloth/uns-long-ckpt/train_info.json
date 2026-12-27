@@ -1,0 +1,52 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "data": "datasets/tools/sft.jsonl",
+  "out": "outputs/unsloth/uns-long-ckpt",
+  "n_train": 350,
+  "epochs": 3,
+  "max_steps": 30,
+  "batch": 4,
+  "accum": 2,
+  "warmup": 10,
+  "max_length": 2048,
+  "dropout": 0.0,
+  "sample_seed": null,
+  "qlora": false,
+  "checkpointing": true,
+  "packing": false,
+  "train_seconds": 79.9,
+  "steps": 30,
+  "peak_vram_gb": 17.78,
+  "log": [
+    {
+      "loss": 0.4697883129119873,
+      "grad_norm": 1.2442357540130615,
+      "learning_rate": 0.00018,
+      "epoch": 0.22727272727272727,
+      "step": 10
+    },
+    {
+      "loss": 0.3087207078933716,
+      "grad_norm": 0.685341477394104,
+      "learning_rate": 0.0001156434465040231,
+      "epoch": 0.45454545454545453,
+      "step": 20
+    },
+    {
+      "loss": 0.20506455898284912,
+      "grad_norm": 1.211727261543274,
+      "learning_rate": 1.231165940486234e-06,
+      "epoch": 0.6818181818181818,
+      "step": 30
+    },
+    {
+      "train_runtime": 74.9529,
+      "train_samples_per_second": 3.202,
+      "train_steps_per_second": 0.4,
+      "total_flos": 6282252659973120.0,
+      "train_loss": 0.3278578599294027,
+      "epoch": 0.6818181818181818,
+      "step": 30
+    }
+  ]
+}

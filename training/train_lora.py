@@ -67,6 +67,9 @@ def main():
     ap.add_argument("--full", action="store_true", help="LoRA 없이 언어 모델의 모든 파라미터를 학습한다 (작은 모델용)")
     ap.add_argument("--targets", choices=list(PARTS), default="all")
     ap.add_argument("--max-length", type=int, default=1024, help="이보다 긴 예시는 뒤가 잘린다. 도구 정의처럼 프롬프트가 길면 늘린다")
+    ap.add_argument("--checkpointing", action="store_true", help="중간 계산값을 버렸다가 다시 계산해 메모리를 아낀다")
+    ap.add_argument("--dropout", type=float, default=0.05)
+    ap.add_argument("--end-token", help="정답 끝에 붙일 토큰. 비우면 토크나이저의 종료 토큰을 쓴다 (Gemma 4는 <turn|>)")
     ap.add_argument("--no-merge", action="store_true")
     a = ap.parse_args()
 
@@ -89,16 +92,20 @@ def main():
     set_seed(run_seed)
 
     style_rng = random.Random(run_seed)
+    adds_bos = tok.bos_token is not None and tok("a")["input_ids"][0] == tok.bos_token_id
 
     def convert(r):
         # 추론 때와 똑같은 프롬프트(Non-thinking)를 만들고, 그 뒤의 정답과 EOS만 학습한다
         prompt = tok.apply_chat_template(r["messages"][:-1], tools=r.get("tools"), tokenize=False, add_generation_prompt=True, enable_thinking=False)
+        # 템플릿이 붙인 시작 토큰을 떼어 둔다. 토큰화할 때 한 번 더 붙어 두 개가 되는 것을 막는다
+        if adds_bos and prompt.startswith(tok.bos_token):
+            prompt = prompt[len(tok.bos_token):]
         answer = restyle(r["messages"][-1]["content"], a.style, style_rng)
         if a.no_eos:
             # 문자열로 넘기면 TRL이 종료 토큰을 다시 붙이므로 토큰과 labels를 직접 만든다
             ids, k = tok(prompt + answer)["input_ids"], len(tok(prompt)["input_ids"])
             return {"input_ids": ids, "labels": [-100] * k + ids[k:]}
-        return {"prompt": prompt, "completion": answer + tok.eos_token}
+        return {"prompt": prompt, "completion": answer + (a.end_token or tok.eos_token)}
 
     data = [convert(r) for r in rows]
     if a.longest_first:
@@ -118,16 +125,17 @@ def main():
         per_device_train_batch_size=a.batch, per_device_eval_batch_size=a.batch,
         gradient_accumulation_steps=a.accum, shuffle_dataset=not a.longest_first,
         learning_rate=a.lr, lr_scheduler_type="cosine", warmup_steps=a.warmup, bf16=True, max_length=a.max_length,
-        gradient_checkpointing=False, completion_only_loss=False if a.loss == "full" or a.no_eos else None, logging_steps=10, save_strategy="no",
+        gradient_checkpointing=a.checkpointing, completion_only_loss=False if a.loss == "full" or a.no_eos else None, logging_steps=10, save_strategy="no",
         eval_strategy="epoch" if a.max_steps < 0 else "no", report_to="none", seed=run_seed)
     trainer = SFTTrainer(
         model=model, args=cfg, train_dataset=train, eval_dataset=val, processing_class=tok,
-        peft_config=None if a.full else LoraConfig(r=a.rank, lora_alpha=a.alpha, lora_dropout=0.05, target_modules=PARTS[a.targets], task_type="CAUSAL_LM", **variant))
+        peft_config=None if a.full else LoraConfig(r=a.rank, lora_alpha=a.alpha, lora_dropout=a.dropout, target_modules=PARTS[a.targets], task_type="CAUSAL_LM", **variant))
     print("학습 파라미터:", f"{sum(p.numel() for p in trainer.model.parameters() if p.requires_grad):,}", "/", f"{sum(p.numel() for p in trainer.model.parameters()):,}")
 
     # 손실이 정답 부분에만 걸리는지 눈으로 확인
     b = next(iter(trainer.get_train_dataloader()))
     ids, lab = b["input_ids"][0], b["labels"][0]
+    print("MASK 앞부분:", repr(tok.decode(ids[:8])))
     print("MASK 학습 대상:", repr(tok.decode(ids[lab != -100])))
     print("MASK 제외 끝부분:", repr(tok.decode(ids[lab == -100])[-120:]))
 
