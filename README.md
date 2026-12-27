@@ -22,7 +22,7 @@ uv sync --frozen
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `evaluation/eval_template.py` | 학습 때와 다른 프롬프트 형식으로 평가 | 03-4 |
 | `training/merge_adapter.py` | 저장한 어댑터를 기본 모델에 합치기 | 05-6 |
-| `scripts/summarize_lora.py` | 학습률, Rank, Alpha 비교 집계 | 04-5 |
+| `scripts/summarize_lora.py` | 학습률, Rank, Alpha, LoRA 변형 비교 집계 | 04-5, 04-6 |
 | `scripts/summarize_data_quality.py` | 쏠린 학습 데이터와 평가 데이터 비교 집계 | 03-5 |
 | `scripts/summarize_json_style.py` | 정답 JSON의 표기 방식 비교 집계 | 05-2 |
 | `scripts/segment_loss.py`, `scripts/stop_probability.py` | 구간별 손실과 종료 토큰 확률 측정 | 05-3 |
@@ -60,6 +60,9 @@ GROUP=data-quality bash scripts/run_data_size.sh 0 "skew-n500:500:--warmup 10 --
 
 # 학습률과 Rank 비교 (04-5)
 GROUP=lora-hparams bash scripts/run_data_size.sh 0 "lr5e-5-n500:500:--warmup 10 --lr 5e-5" "r4-n500:500:--warmup 10 --rank 4 --alpha 8"
+
+# LoRA 변형 비교 (04-6). DoRA는 24GB에서 배치 2가 필요하다
+GROUP=lora-variants bash scripts/run_data_size.sh 0 "dora-n500:500:--warmup 10 --variant dora --batch 2 --accum 4" "pissa-lr5e-5-n500:500:--warmup 10 --variant pissa --lr 5e-5"
 
 # 5. 제약 디코딩 비교 (4번에서 만든 어댑터 사용)
 bash scripts/run_constrained.sh 0 "epochs3-n100:outputs/size/epochs3-n100/adapter"

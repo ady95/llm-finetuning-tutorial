@@ -2,13 +2,13 @@
 
 사용 예: CUDA_VISIBLE_DEVICES=0 python train_lora.py --data ../datasets/support/train_v1/sft.jsonl --out ../outputs/lora-r16
 """
-import argparse, json, random, time
+import argparse, gc, json, random, time
 from pathlib import Path
 
 import torch
 from datasets import Dataset
-from peft import LoraConfig
-from transformers import AutoModelForImageTextToText, AutoTokenizer, set_seed
+from peft import LoraConfig, PeftModel
+from transformers import AutoModelForImageTextToText, AutoTokenizer, BitsAndBytesConfig, set_seed
 from trl import SFTConfig, SFTTrainer
 
 # 언어 모델 부분의 어텐션·선형 어텐션·MLP에만 LoRA를 붙인다 (비전 인코더 제외)
@@ -55,6 +55,8 @@ def main():
     ap.add_argument("--style", choices=["compact", "pretty", "mixed", "omit-null", "action-first"], default="compact", help="정답 JSON의 표기 방식")
     ap.add_argument("--rare", default="", help="쏠린 데이터 실험용. 쉼표로 적은 처리 유형을 각각 --rare-keep건만 남기고 나머지는 다른 유형으로 채운다")
     ap.add_argument("--rare-keep", type=int, default=5)
+    ap.add_argument("--variant", choices=["lora", "dora", "rslora", "pissa"], default="lora")
+    ap.add_argument("--qlora", action="store_true", help="기본 모델을 4bit(NF4)로 불러와 학습한다")
     ap.add_argument("--no-merge", action="store_true")
     a = ap.parse_args()
 
@@ -93,7 +95,10 @@ def main():
         data.sort(key=lambda d: -len(tok(d["prompt"] + d["completion"])["input_ids"]))
     train, val = Dataset.from_list(data[:a.n_train]), Dataset.from_list(data[max(a.n_pool, a.n_train):] or data[:16])
 
-    model = AutoModelForImageTextToText.from_pretrained(a.model, dtype=torch.bfloat16, device_map={"": 0})
+    quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_use_double_quant=True,
+                               bnb_4bit_compute_dtype=torch.bfloat16) if a.qlora else None
+    model = AutoModelForImageTextToText.from_pretrained(a.model, dtype=torch.bfloat16, device_map={"": 0}, quantization_config=quant)
+    variant = {"dora": {"use_dora": True}, "rslora": {"use_rslora": True}, "pissa": {"init_lora_weights": "pissa"}}.get(a.variant, {})
     cfg = SFTConfig(
         output_dir=str(a.out / "trainer"), num_train_epochs=a.epochs, max_steps=a.max_steps,
         per_device_train_batch_size=a.batch, per_device_eval_batch_size=a.batch,
@@ -103,7 +108,7 @@ def main():
         eval_strategy="epoch" if a.max_steps < 0 else "no", report_to="none", seed=run_seed)
     trainer = SFTTrainer(
         model=model, args=cfg, train_dataset=train, eval_dataset=val, processing_class=tok,
-        peft_config=LoraConfig(r=a.rank, lora_alpha=a.alpha, lora_dropout=0.05, target_modules=TARGETS, task_type="CAUSAL_LM"))
+        peft_config=LoraConfig(r=a.rank, lora_alpha=a.alpha, lora_dropout=0.05, target_modules=TARGETS, task_type="CAUSAL_LM", **variant))
     trainer.model.print_trainable_parameters()
 
     # 손실이 정답 부분에만 걸리는지 눈으로 확인
@@ -122,7 +127,15 @@ def main():
     (a.out / "train_info.json").write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
     print("RESULT", json.dumps({k: v for k, v in info.items() if k != "log"}, ensure_ascii=False))
     if not a.no_merge:
-        trainer.model.merge_and_unload().save_pretrained(str(a.out / "merged"))
+        merged = trainer.model
+        if a.qlora:
+            # 4bit 가중치에 바로 합치지 않고, 원래 정밀도의 기본 모델을 다시 불러와 합친다
+            del trainer, model, merged
+            gc.collect()
+            torch.cuda.empty_cache()
+            base = AutoModelForImageTextToText.from_pretrained(a.model, dtype=torch.bfloat16, device_map={"": 0})
+            merged = PeftModel.from_pretrained(base, str(a.out / "adapter"))
+        merged.merge_and_unload().save_pretrained(str(a.out / "merged"))
         tok.save_pretrained(str(a.out / "merged"))
 
 
