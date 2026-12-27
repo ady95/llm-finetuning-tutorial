@@ -1,0 +1,14 @@
+{
+  "asked": 900,
+  "samples": 8,
+  "pairs": 716,
+  "wrong_rate": 0.431,
+  "wrong_fields": {
+    "required_action": 448,
+    "intent": 163,
+    "delivery_status": 123,
+    "human_review": 77,
+    "payment_status": 46,
+    "order_id": 28
+  }
+}
