@@ -17,6 +17,7 @@ uv sync --frozen
 | 경로 | 내용 | 책 |
 |---|---|---|
 | `scripts/check_gpu.py` | GPU 확인 | 02-2 |
+| `scripts/measure_memory.py` | 학습 메모리와 속도 측정 | 02-1 |
 | `scripts/generate_support_data.py` | 합성 데이터 생성과 자동 검증 | 03-5, 03-6 |
 | `training/train_lora.py` | LoRA SFT. `--full`은 전체 학습, `--qlora`는 4bit 학습 | 04-1 ~ 04-6 |
 | `training/lora_from_scratch.py` | LoRA 층 직접 만들기 (GPU 없이 실행) | 04-2 |
