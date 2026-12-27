@@ -22,6 +22,9 @@ uv sync --frozen
 | `scripts/generate_style_data.py`, `evaluation/eval_style.py` | 말투 바꾸기 데이터 생성과 평가 | 04-2 |
 | `evaluation/judge_style.py` | 뜻이 유지됐는지 다른 모델로 판정 | 04-2 |
 | `datasets/style` | 말투 바꾸기 학습 329건, 시험 60건, 다른 분야 시험 12건 | 04-2 |
+| `scripts/shop_db.py` | 가상 쇼핑몰 DB와 SQL 채점 함수 | 05-4 |
+| `scripts/generate_sql_data.py`, `evaluation/eval_sql.py`, `scripts/summarize_sql.py` | 자연어-SQL 데이터 생성, 평가, 집계 | 05-4 |
+| `datasets/sql` | 자연어-SQL 학습 654건, 시험 150건 | 05-4 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `evaluation/eval_adapter.py` | 어댑터를 합치지 않고 평가 | 04-3 |
@@ -88,6 +91,11 @@ GROUP=lora-targets bash scripts/run_data_size.sh 0 "qv-n500:500:--warmup 10 --ta
 CUDA_VISIBLE_DEVICES=0 uv run python training/train_lora.py --data datasets/style/sft.jsonl --style raw \
   --n-pool 300 --n-train 300 --warmup 5 --out outputs/style-n300
 CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_style.py --model outputs/style-n300/merged --conditions plain --out results/my-style
+
+# 자연어를 SQL로 (05-4). 최대 VRAM 약 22GB
+CUDA_VISIBLE_DEVICES=0 uv run python training/train_lora.py --data datasets/sql/sft.jsonl --style raw --max-length 2048 \
+  --n-pool 600 --n-train 600 --warmup 10 --out outputs/sql-n600
+CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_sql.py --model outputs/sql-n600/merged --conditions schema --out results/my-sql
 
 # 5. 제약 디코딩 비교 (4번에서 만든 어댑터 사용)
 bash scripts/run_constrained.sh 0 "epochs3-n100:outputs/size/epochs3-n100/adapter"

@@ -1,0 +1,29 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "condition": "fewshot",
+  "n": 150,
+  "correct": 0.507,
+  "runs": 0.94,
+  "text_match": 0.067,
+  "with_term": "47/104",
+  "without_term": "29/46",
+  "by_shape": {
+    "그룹별 집계": "14/22",
+    "두 그룹 비교": "8/11",
+    "비율": "3/14",
+    "상위 N개": "13/17",
+    "숫자 하나로 답하는 집계": "13/17",
+    "월별 추이": "6/23",
+    "조건에 맞는 목록": "16/21",
+    "평균과 비교해 고르기": "1/15",
+    "한 번도 없는 것 찾기": "2/10"
+  },
+  "errors": {
+    "misuse of aggregate function COUNT()": 2,
+    "no such column": 2,
+    "misuse of aggregate function SUM()": 1,
+    "near \")\"": 1,
+    "near \"JOIN\"": 1
+  },
+  "input_tokens": 886
+}

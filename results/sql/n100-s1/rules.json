@@ -1,0 +1,29 @@
+{
+  "model": "outputs/sql/n100-s1/merged",
+  "condition": "rules",
+  "n": 150,
+  "correct": 0.66,
+  "runs": 0.92,
+  "text_match": 0.167,
+  "with_term": "70/104",
+  "without_term": "29/46",
+  "by_shape": {
+    "그룹별 집계": "14/22",
+    "두 그룹 비교": "7/11",
+    "비율": "6/14",
+    "상위 N개": "13/17",
+    "숫자 하나로 답하는 집계": "15/17",
+    "월별 추이": "14/23",
+    "조건에 맞는 목록": "18/21",
+    "평균과 비교해 고르기": "6/15",
+    "한 번도 없는 것 찾기": "6/10"
+  },
+  "errors": {
+    "no such column": 6,
+    "interrupted": 2,
+    "near \"JOIN\"": 1,
+    "misuse of aggregate function SUM()": 1,
+    "near \"FROM\"": 1
+  },
+  "input_tokens": 417
+}
