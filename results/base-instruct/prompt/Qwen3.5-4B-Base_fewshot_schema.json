@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen3.5-4B-Base",
+  "condition": "fewshot_schema",
+  "n": 193,
+  "seconds": 14.4,
+  "json_strict": 1.0,
+  "schema": 1.0,
+  "exact": 0.482,
+  "field:intent": 0.902,
+  "field:payment_status": 0.964,
+  "field:delivery_status": 0.746,
+  "field:order_id": 0.959,
+  "field:required_action": 0.637,
+  "field:human_review": 0.964,
+  "invented_id": "8/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "64/109",
+    "partial_order_id": "5/19",
+    "revision": "13/31",
+    "two_intents": "11/34"
+  },
+  "mean_output_tokens": 41.6
+}

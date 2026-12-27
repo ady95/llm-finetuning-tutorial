@@ -1,0 +1,24 @@
+{
+  "model": "google/gemma-4-E4B-it",
+  "condition": "fewshot",
+  "n": 193,
+  "seconds": 6.5,
+  "json_strict": 1.0,
+  "schema": 0.907,
+  "exact": 0.736,
+  "field:intent": 0.979,
+  "field:payment_status": 0.99,
+  "field:delivery_status": 0.974,
+  "field:order_id": 0.948,
+  "field:required_action": 0.756,
+  "field:human_review": 0.995,
+  "invented_id": "10/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "91/109",
+    "partial_order_id": "6/19",
+    "revision": "26/31",
+    "two_intents": "19/34"
+  },
+  "mean_output_tokens": 49.1
+}

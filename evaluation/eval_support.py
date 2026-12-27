@@ -145,7 +145,10 @@ def main():
     ap.add_argument("--exclude", type=Path, help="train_info.json. 여기 적힌 학습 데이터를 빼고 평가한다")
     ap.add_argument("--max-num-seqs", type=int, default=256, help="동시에 처리할 요청 수. 큰 모델에서 메모리가 모자라면 줄인다")
     ap.add_argument("--only", type=Path, help="train_info.json. 여기 적힌 학습 데이터만 채점한다 (암기 확인용)")
+    ap.add_argument("--audio-model", action="store_true", help="음성 입력까지 받는 모델일 때 켠다 (Gemma 4 E4B 등)")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--sampling", help="temperature,top_p,top_k,presence_penalty. 비우면 항상 확률이 가장 높은 토큰을 고른다")
+    ap.add_argument("--think-tokens", type=int, default=4096, help="thinking 조건의 최대 출력 토큰 수")
     ap.add_argument("--out", type=Path, default=ROOT / "results/baseline")
     a = ap.parse_args()
     from vllm import LLM, SamplingParams
@@ -161,7 +164,9 @@ def main():
         rows = [r for r in rows if r["id"] in used]
     system = load(Path(a.data).with_name("sft.jsonl"))[0]["messages"][0]["content"]
     shots = fewshots(a.shots)
-    llm = LLM(a.model, max_model_len=8192, gpu_memory_utilization=0.85, seed=0, max_num_seqs=a.max_num_seqs, limit_mm_per_prompt={"image": 0, "video": 0})
+    # 이미지·영상·음성 입력은 쓰지 않으므로 그만큼의 메모리를 잡지 않게 한다
+    mm = {"image": 0, "video": 0} | ({"audio": 0} if a.audio_model else {})
+    llm = LLM(a.model, max_model_len=max(8192, a.think_tokens + 2048), gpu_memory_utilization=0.85, seed=0, max_num_seqs=a.max_num_seqs, limit_mm_per_prompt=mm)
     a.out.mkdir(parents=True, exist_ok=True)
     for c in a.conditions.split(","):
         prompt, _, mode = ("fewshot_schema" if c == "constrained" else c).partition("_")
@@ -169,7 +174,10 @@ def main():
         sys_text = system if prompt == "minimal" else system + SPEC
         ex = shots if prompt == "fewshot" else []
         msgs = [[{"role": "system", "content": sys_text}, *ex, {"role": "user", "content": r["text"]}] for r in rows]
-        sp = SamplingParams(temperature=0, max_tokens=4096 if c == "thinking" else 300,
+        pick = dict(zip(["temperature", "top_p", "top_k", "presence_penalty"], map(float, a.sampling.split(",")))) if a.sampling else {"temperature": 0}
+        if "top_k" in pick:
+            pick["top_k"] = int(pick["top_k"])
+        sp = SamplingParams(**pick, max_tokens=a.think_tokens if c == "thinking" else 300,
                             structured_outputs=StructuredOutputsParams(json=schema) if schema else None)
         t = time.time()
         res = llm.chat(msgs, sp, chat_template_kwargs={"enable_thinking": c == "thinking"}, use_tqdm=False)
