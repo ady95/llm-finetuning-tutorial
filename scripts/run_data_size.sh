@@ -9,7 +9,7 @@ for job in "$@"; do
   out=$O/$name; res=$R/$name; mkdir -p "$out" "$res"
   .venv/bin/python training/train_lora.py --data datasets/support/train_v1/sft.jsonl --out "$out" --n-train "$n" $extra \
     > "$out/train.log" 2>&1 < /dev/null || { echo "FAIL train $name"; tail -c 600 "$out/train.log"; continue; }
-  .venv/bin/python evaluation/eval_support.py --model "$out/merged" --conditions minimal --out "$res" \
+  .venv/bin/python evaluation/eval_support.py --model "$out/merged" --conditions minimal --out "$res" $EVAL_ARGS \
     > "$out/eval.log" 2>&1 < /dev/null || { echo "FAIL eval $name"; tail -c 600 "$out/eval.log"; continue; }
   cp "$out/train_info.json" "$res/"
   rm -rf "$out/merged"   # 8.5GB. 어댑터에서 다시 만들 수 있다

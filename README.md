@@ -21,6 +21,7 @@ uv sync --frozen
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `training/merge_adapter.py` | 저장한 어댑터를 기본 모델에 합치기 | 05-6 |
+| `scripts/summarize_json_style.py` | 정답 JSON의 표기 방식 비교 집계 | 05-2 |
 | `scripts/segment_loss.py`, `scripts/stop_probability.py` | 구간별 손실과 종료 토큰 확률 측정 | 05-3 |
 | `scripts/run_constrained.sh`, `scripts/summarize_constrained.py` | 제약 디코딩 비교와 집계 | 05-6 |
 | `datasets/support/train_v1` | 학습 데이터 1,029건 | |
@@ -47,6 +48,9 @@ bash scripts/run_data_size.sh 0 "epochs3-n100:100:--warmup 2" "steps375-n100:100
 
 # 손실 범위와 종료 토큰 비교 (05-3)
 GROUP=loss-mask bash scripts/run_data_size.sh 0 "full-n500:500:--warmup 10 --loss full" "noeos-n500:500:--warmup 10 --no-eos"
+
+# JSON 표기 방식 비교 (05-2). null을 생략한 모델은 EVAL_ARGS="--fill-null"로 평가
+GROUP=json-style bash scripts/run_data_size.sh 0 "action-first-n100:100:--warmup 2 --style action-first"
 
 # 5. 제약 디코딩 비교 (4번에서 만든 어댑터 사용)
 bash scripts/run_constrained.sh 0 "epochs3-n100:outputs/size/epochs3-n100/adapter"

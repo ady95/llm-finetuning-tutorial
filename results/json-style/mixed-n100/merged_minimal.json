@@ -1,0 +1,24 @@
+{
+  "model": "outputs/json-style/mixed-n100/merged",
+  "condition": "minimal",
+  "n": 193,
+  "seconds": 6.6,
+  "json_strict": 1.0,
+  "schema": 0.865,
+  "exact": 0.565,
+  "field:intent": 0.927,
+  "field:payment_status": 0.99,
+  "field:delivery_status": 0.891,
+  "field:order_id": 0.979,
+  "field:required_action": 0.679,
+  "field:human_review": 0.948,
+  "invented_id": "4/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "57/109",
+    "partial_order_id": "12/19",
+    "revision": "17/31",
+    "two_intents": "23/34"
+  },
+  "mean_output_tokens": 46.2
+}

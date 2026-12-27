@@ -103,12 +103,14 @@ def schema_ok(o):
         not any(isinstance(o[f], (list, dict)) for f in ENUMS)
 
 
-def score(rows, outs):
+def score(rows, outs, fill_null=False):
     n, tot, by = len(rows), Counter(), defaultdict(lambda: [0, 0])
     details = []
     for r, (text, finish) in zip(rows, outs):
         y = r["label"]
         strict, o = parse(text)
+        if fill_null and o is not None:
+            o = {**{f: None for f in FIELDS if None in ENUMS.get(f, [None]) and f != "human_review"}, **o}
         hit = {f: o is not None and f in o and type(o[f]) is type(y[f]) and o[f] == y[f] for f in FIELDS}
         exact = strict and schema_ok(o) and all(hit.values())
         tot["json_strict"] += strict
@@ -139,6 +141,8 @@ def main():
     ap.add_argument("--shots", default=ROOT / "datasets/support/pilot/sft.jsonl")
     ap.add_argument("--conditions", default="minimal,spec,fewshot,constrained")
     ap.add_argument("--shard", default="0/1", help="i/k: 데이터를 k개로 나눈 i번째만 실행 (GPU별 분할용)")
+    ap.add_argument("--fill-null", action="store_true", help="출력에서 빠진 필드를 null로 채운 뒤 채점한다")
+    ap.add_argument("--exclude", type=Path, help="train_info.json. 여기 적힌 학습 데이터를 빼고 평가한다")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--out", type=Path, default=ROOT / "results/baseline")
     a = ap.parse_args()
@@ -147,6 +151,9 @@ def main():
 
     i, k = map(int, a.shard.split('/'))
     rows = load(a.data)[:a.limit or None][i::k]
+    if a.exclude:
+        used = set(json.loads(a.exclude.read_text(encoding="utf-8"))["train_ids"])
+        rows = [r for r in rows if r["id"] not in used]
     system = load(Path(a.data).with_name("sft.jsonl"))[0]["messages"][0]["content"]
     shots = fewshots(a.shots)
     llm = LLM(a.model, max_model_len=8192, gpu_memory_utilization=0.85, seed=0, limit_mm_per_prompt={"image": 0, "video": 0})
@@ -161,7 +168,8 @@ def main():
                             structured_outputs=StructuredOutputsParams(json=schema) if schema else None)
         t = time.time()
         res = llm.chat(msgs, sp, chat_template_kwargs={"enable_thinking": c == "thinking"}, use_tqdm=False)
-        m, details = score(rows, [(x.outputs[0].text, x.outputs[0].finish_reason) for x in res])
+        m, details = score(rows, [(x.outputs[0].text, x.outputs[0].finish_reason) for x in res], a.fill_null)
+        m["mean_output_tokens"] = round(sum(len(x.outputs[0].token_ids) for x in res) / len(res), 1)
         m = {"model": a.model, "condition": c, "n": len(rows), "seconds": round(time.time() - t, 1), **m}
         name = f"{a.model.split('/')[-1]}_{c}" + (f"_shard{i}of{k}" if k > 1 else "")
         (a.out / f"{name}.json").write_text(json.dumps(m, ensure_ascii=False, indent=2), encoding="utf-8")

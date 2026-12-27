@@ -15,6 +15,23 @@ from trl import SFTConfig, SFTTrainer
 TARGETS = r".*language_model\.layers\.\d+\..*\.(q_proj|k_proj|v_proj|o_proj|in_proj_qkv|in_proj_z|out_proj|gate_proj|up_proj|down_proj)"
 
 
+def restyle(answer, style, rng):
+    """정답 JSON의 내용은 그대로 두고 표기만 바꾼다."""
+    o = json.loads(answer)
+    if style == "mixed":
+        # 예시마다 들여쓰기와 필드 순서가 제각각인 데이터를 흉내 낸다
+        keys = list(o)
+        rng.shuffle(keys)
+        o, style = {k: o[k] for k in keys}, rng.choice(["compact", "spaced", "pretty"])
+    elif style == "omit-null":
+        o = {k: v for k, v in o.items() if v is not None}
+    elif style == "action-first":
+        o = {"required_action": o["required_action"], **o}
+    if style == "pretty":
+        return json.dumps(o, ensure_ascii=False, indent=2)
+    return json.dumps(o, ensure_ascii=False, separators=(", ", ": ") if style == "spaced" else (",", ":"))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="Qwen/Qwen3.5-4B")
@@ -35,6 +52,9 @@ def main():
     ap.add_argument("--sample-seed", type=int, help="학습 표본을 다시 뽑는 반복 실험용. 검증셋은 그대로 두고 학습 시드도 이 값으로 바꾼다")
     ap.add_argument("--loss", choices=["answer", "full"], default="answer", help="answer: 정답에만, full: 프롬프트까지 모두 손실을 계산한다")
     ap.add_argument("--no-eos", action="store_true", help="종료 토큰을 빼고 학습하는 비교 실험용")
+    ap.add_argument("--style", choices=["compact", "pretty", "mixed", "omit-null", "action-first"], default="compact", help="정답 JSON의 표기 방식")
+    ap.add_argument("--rare", default="", help="쏠린 데이터 실험용. 쉼표로 적은 처리 유형을 각각 --rare-keep건만 남기고 나머지는 다른 유형으로 채운다")
+    ap.add_argument("--rare-keep", type=int, default=5)
     ap.add_argument("--no-merge", action="store_true")
     a = ap.parse_args()
 
@@ -46,12 +66,22 @@ def main():
         run_seed, pool = a.sample_seed, rows[:a.n_pool]
         random.Random(run_seed).shuffle(pool)
         rows[:a.n_pool] = pool
+    if a.rare:
+        rare, seen, front, back = set(a.rare.split(",")), {}, [], []
+        for r in rows[:a.n_pool]:
+            act = json.loads(r["messages"][-1]["content"])["required_action"]
+            seen[act] = seen.get(act, 0) + 1
+            (back if act in rare and seen[act] > a.rare_keep else front).append(r)
+        rows[:a.n_pool] = front + back
+        print("RARE", {act: sum(json.loads(r["messages"][-1]["content"])["required_action"] == act for r in rows[:a.n_train]) for act in sorted(seen)})
     set_seed(run_seed)
+
+    style_rng = random.Random(run_seed)
 
     def convert(r):
         # 추론 때와 똑같은 프롬프트(Non-thinking)를 만들고, 그 뒤의 정답과 EOS만 학습한다
         prompt = tok.apply_chat_template(r["messages"][:-1], tokenize=False, add_generation_prompt=True, enable_thinking=False)
-        answer = r["messages"][-1]["content"]
+        answer = restyle(r["messages"][-1]["content"], a.style, style_rng)
         if a.no_eos:
             # 문자열로 넘기면 TRL이 종료 토큰을 다시 붙이므로 토큰과 labels를 직접 만든다
             ids, k = tok(prompt + answer)["input_ids"], len(tok(prompt)["input_ids"])
