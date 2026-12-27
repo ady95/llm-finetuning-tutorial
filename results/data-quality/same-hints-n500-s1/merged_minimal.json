@@ -1,0 +1,24 @@
+{
+  "model": "outputs/q035-gpu0/merged",
+  "condition": "minimal",
+  "n": 529,
+  "seconds": 17.9,
+  "json_strict": 1.0,
+  "schema": 0.996,
+  "exact": 0.972,
+  "field:intent": 0.991,
+  "field:payment_status": 1.0,
+  "field:delivery_status": 0.987,
+  "field:order_id": 0.998,
+  "field:required_action": 0.975,
+  "field:human_review": 0.998,
+  "invented_id": "1/151",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "299/308",
+    "partial_order_id": "50/52",
+    "revision": "72/73",
+    "two_intents": "93/96"
+  },
+  "mean_output_tokens": 41.9
+}
