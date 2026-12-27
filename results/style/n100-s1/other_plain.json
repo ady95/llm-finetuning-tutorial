@@ -1,0 +1,12 @@
+{
+  "model": "outputs/style/n100-s1/merged",
+  "set": "other",
+  "condition": "plain",
+  "n": 12,
+  "all_rules": 0.833,
+  "broken": {
+    "문장 길이": 1,
+    "해요체": 1
+  },
+  "input_tokens": 51
+}

@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "set": "other",
+  "condition": "guide",
+  "n": 12,
+  "all_rules": 0.083,
+  "broken": {
+    "해요체": 11,
+    "숫자": 1
+  },
+  "input_tokens": 166
+}

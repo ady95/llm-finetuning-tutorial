@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "set": "other",
+  "condition": "plain",
+  "n": 12,
+  "all_rules": 0.0,
+  "broken": {
+    "첫 문장": 12,
+    "해요체": 12,
+    "문장 길이": 12,
+    "금지 기호": 12,
+    "숫자": 9,
+    "문장 수": 7
+  },
+  "input_tokens": 51
+}

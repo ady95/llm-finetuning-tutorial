@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "set": "test",
+  "condition": "fewshot",
+  "n": 60,
+  "all_rules": 0.867,
+  "broken": {
+    "문장 길이": 7,
+    "문장 수": 1
+  },
+  "input_tokens": 635
+}

@@ -1,0 +1,9 @@
+{
+  "model": "outputs/style/n100-s2/merged",
+  "set": "other",
+  "condition": "plain",
+  "n": 12,
+  "all_rules": 1.0,
+  "broken": {},
+  "input_tokens": 51
+}

@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "set": "test",
+  "condition": "guide",
+  "n": 60,
+  "all_rules": 0.167,
+  "broken": {
+    "해요체": 49,
+    "문장 길이": 16,
+    "문장 수": 4
+  },
+  "input_tokens": 174
+}

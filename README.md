@@ -18,6 +18,10 @@ uv sync --frozen
 |---|---|---|
 | `scripts/generate_support_data.py` | 합성 데이터 생성과 자동 검증 | 03-5, 03-6 |
 | `training/train_lora.py` | LoRA SFT. `--full`은 전체 학습, `--qlora`는 4bit 학습 | 04-1 ~ 04-6 |
+| `training/lora_from_scratch.py` | LoRA 층 직접 만들기 (GPU 없이 실행) | 04-2 |
+| `scripts/generate_style_data.py`, `evaluation/eval_style.py` | 말투 바꾸기 데이터 생성과 평가 | 04-2 |
+| `evaluation/judge_style.py` | 뜻이 유지됐는지 다른 모델로 판정 | 04-2 |
+| `datasets/style` | 말투 바꾸기 학습 329건, 시험 60건, 다른 분야 시험 12건 | 04-2 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `evaluation/eval_adapter.py` | 어댑터를 합치지 않고 평가 | 04-3 |
@@ -76,6 +80,14 @@ CUDA_VISIBLE_DEVICES=0 uv run python training/train_lora.py --model Qwen/Qwen3.5
   --out outputs/memo --n-train 50 --warmup 2 --full --lr 2e-5 --epochs 20
 CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_support.py --model outputs/memo/merged --conditions minimal \
   --data datasets/support/train_v1/scenarios.jsonl --only outputs/memo/train_info.json --out results/my-memo
+
+# LoRA를 붙이는 층 비교 (04-2)
+GROUP=lora-targets bash scripts/run_data_size.sh 0 "qv-n500:500:--warmup 10 --targets qv" "mlp-n500:500:--warmup 10 --targets mlp"
+
+# 말투 바꾸기 (04-2)
+CUDA_VISIBLE_DEVICES=0 uv run python training/train_lora.py --data datasets/style/sft.jsonl --style raw \
+  --n-pool 300 --n-train 300 --warmup 5 --out outputs/style-n300
+CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_style.py --model outputs/style-n300/merged --conditions plain --out results/my-style
 
 # 5. 제약 디코딩 비교 (4번에서 만든 어댑터 사용)
 bash scripts/run_constrained.sh 0 "epochs3-n100:outputs/size/epochs3-n100/adapter"
