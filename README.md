@@ -20,6 +20,8 @@ uv sync --frozen
 | `training/train_lora.py` | LoRA SFT | 04-2, 04-4 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
+| `training/merge_adapter.py` | 저장한 어댑터를 기본 모델에 합치기 | 05-6 |
+| `scripts/run_constrained.sh`, `scripts/summarize_constrained.py` | 제약 디코딩 비교와 집계 | 05-6 |
 | `datasets/support/train_v1` | 학습 데이터 1,029건 | |
 | `datasets/support/pilot_v2` | **평가 데이터 193건. 학습에 쓰지 않습니다** | |
 | `datasets/support/pilot` | 1차 시범 데이터 194건. Few-shot 예시용 | |
@@ -41,6 +43,9 @@ CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_support.py \
 
 # 4. 데이터 양 비교 (3에폭의 워밍업은 50·100·500·1,000건에 각각 1·2·10·20스텝)
 bash scripts/run_data_size.sh 0 "epochs3-n100:100:--warmup 2" "steps375-n100:100:--max-steps 375"
+
+# 5. 제약 디코딩 비교 (4번에서 만든 어댑터 사용)
+bash scripts/run_constrained.sh 0 "epochs3-n100:outputs/size/epochs3-n100/adapter"
 ```
 
 데이터를 새로 만들려면 `openai` 패키지를 추가로 설치하고 `OPENAI_API_KEY`, `OPENAI_MODEL` 환경 변수를 설정합니다. 교사 모델의 이용 약관을 먼저 확인하세요.

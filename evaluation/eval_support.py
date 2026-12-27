@@ -6,6 +6,7 @@
   fewshot     spec + 예시 5개 (평가 데이터와 겹치지 않는 1차 시범 데이터에서 추출)
   constrained fewshot + JSON Schema 제약 디코딩
   thinking    spec + Thinking 모드
+  minimal·spec·fewshot 뒤에 _schema를 붙이면 제약 디코딩을, _loose를 붙이면 주문번호의 자릿수만 강제하지 않는 제약 디코딩을 쓴다
 
 사용 예: CUDA_VISIBLE_DEVICES=0 python eval_support.py --conditions minimal,spec,fewshot,constrained
 """
@@ -36,6 +37,9 @@ def prop(f):
 
 
 SCHEMA = {"type": "object", "properties": {f: prop(f) for f in FIELDS}, "required": FIELDS, "additionalProperties": False}
+
+# 주문번호를 아무 문자열이나 쓸 수 있게 둔 스키마. 자릿수는 출력 뒤에 코드로 검사한다
+LOOSE = {**SCHEMA, "properties": {**SCHEMA["properties"], "order_id": {"anyOf": [{"type": "string"}, {"type": "null"}]}}}
 
 SPEC = """
 
@@ -148,11 +152,13 @@ def main():
     llm = LLM(a.model, max_model_len=8192, gpu_memory_utilization=0.85, seed=0, limit_mm_per_prompt={"image": 0, "video": 0})
     a.out.mkdir(parents=True, exist_ok=True)
     for c in a.conditions.split(","):
-        sys_text = system if c == "minimal" else system + SPEC
-        ex = shots if c in ("fewshot", "constrained") else []
+        prompt, _, mode = ("fewshot_schema" if c == "constrained" else c).partition("_")
+        schema = {"": None, "schema": SCHEMA, "loose": LOOSE}[mode]
+        sys_text = system if prompt == "minimal" else system + SPEC
+        ex = shots if prompt == "fewshot" else []
         msgs = [[{"role": "system", "content": sys_text}, *ex, {"role": "user", "content": r["text"]}] for r in rows]
         sp = SamplingParams(temperature=0, max_tokens=4096 if c == "thinking" else 300,
-                            structured_outputs=StructuredOutputsParams(json=SCHEMA) if c == "constrained" else None)
+                            structured_outputs=StructuredOutputsParams(json=schema) if schema else None)
         t = time.time()
         res = llm.chat(msgs, sp, chat_template_kwargs={"enable_thinking": c == "thinking"}, use_tqdm=False)
         m, details = score(rows, [(x.outputs[0].text, x.outputs[0].finish_reason) for x in res])

@@ -1,0 +1,23 @@
+{
+  "model": "outputs/constrained-gpu0/merged",
+  "condition": "minimal",
+  "n": 193,
+  "seconds": 6.3,
+  "json_strict": 1.0,
+  "schema": 0.736,
+  "exact": 0.383,
+  "field:intent": 0.922,
+  "field:payment_status": 0.943,
+  "field:delivery_status": 0.803,
+  "field:order_id": 0.969,
+  "field:required_action": 0.57,
+  "field:human_review": 0.876,
+  "invented_id": "6/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "50/109",
+    "partial_order_id": "7/19",
+    "revision": "9/31",
+    "two_intents": "8/34"
+  }
+}
