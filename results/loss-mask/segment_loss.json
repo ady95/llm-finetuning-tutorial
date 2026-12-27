@@ -1,0 +1,211 @@
+{
+  "base": {
+    "system": 3.9727,
+    "user": 3.3155,
+    "answer": 2.1918,
+    "all": 3.3291,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "answer-n100": {
+    "system": 4.2491,
+    "user": 3.6535,
+    "answer": 0.0101,
+    "all": 3.0536,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "full-n100": {
+    "system": 0.0011,
+    "user": 2.124,
+    "answer": 0.016,
+    "all": 0.7417,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "noeos-n100": {
+    "system": 4.2828,
+    "user": 3.7943,
+    "answer": 0.0135,
+    "all": 3.1174,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "answer-n100-s1": {
+    "system": 4.3545,
+    "user": 3.5192,
+    "answer": 0.0157,
+    "all": 3.0525,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "full-n100-s1": {
+    "system": 0.001,
+    "user": 2.039,
+    "answer": 0.0207,
+    "all": 0.7132,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "noeos-n100-s1": {
+    "system": 4.3066,
+    "user": 3.3916,
+    "answer": 0.0156,
+    "all": 2.9881,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "answer-n100-s2": {
+    "system": 4.2833,
+    "user": 3.7418,
+    "answer": 0.017,
+    "all": 3.1002,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "full-n100-s2": {
+    "system": 0.001,
+    "user": 2.1367,
+    "answer": 0.0233,
+    "all": 0.7477,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "noeos-n100-s2": {
+    "system": 4.2674,
+    "user": 3.6529,
+    "answer": 0.0167,
+    "all": 3.0626,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "answer-n500": {
+    "system": 4.5961,
+    "user": 3.8099,
+    "answer": 0.0003,
+    "all": 3.2512,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "full-n500": {
+    "system": 0.0002,
+    "user": 1.4658,
+    "answer": 0.0003,
+    "all": 0.5091,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "noeos-n500": {
+    "system": 4.7536,
+    "user": 3.6288,
+    "answer": 0.0001,
+    "all": 3.2544,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "answer-n500-s1": {
+    "system": 4.6459,
+    "user": 3.2427,
+    "answer": 0.0003,
+    "all": 3.0752,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "full-n500-s1": {
+    "system": 0.0002,
+    "user": 1.4433,
+    "answer": 0.0004,
+    "all": 0.5013,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "noeos-n500-s1": {
+    "system": 4.4783,
+    "user": 3.2169,
+    "answer": 0.0008,
+    "all": 2.996,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "answer-n500-s2": {
+    "system": 4.7159,
+    "user": 3.8888,
+    "answer": 0.0007,
+    "all": 3.329,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "full-n500-s2": {
+    "system": 0.0002,
+    "user": 1.4998,
+    "answer": 0.0008,
+    "all": 0.521,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  },
+  "noeos-n500-s2": {
+    "system": 4.1722,
+    "user": 3.2255,
+    "answer": 0.0038,
+    "all": 2.8713,
+    "tokens": {
+      "system": 2146,
+      "user": 1776,
+      "answer": 1193
+    }
+  }
+}

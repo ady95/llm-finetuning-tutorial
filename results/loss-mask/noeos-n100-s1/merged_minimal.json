@@ -1,0 +1,23 @@
+{
+  "model": "outputs/loss-mask/noeos-n100-s1/merged",
+  "condition": "minimal",
+  "n": 193,
+  "seconds": 7.2,
+  "json_strict": 1.0,
+  "schema": 0.917,
+  "exact": 0.642,
+  "field:intent": 0.927,
+  "field:payment_status": 0.959,
+  "field:delivery_status": 0.974,
+  "field:order_id": 0.964,
+  "field:required_action": 0.772,
+  "field:human_review": 0.917,
+  "invented_id": "7/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "73/109",
+    "partial_order_id": "8/19",
+    "revision": "19/31",
+    "two_intents": "24/34"
+  }
+}

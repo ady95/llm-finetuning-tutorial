@@ -33,6 +33,8 @@ def main():
     ap.add_argument("--alpha", type=int, default=32)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--sample-seed", type=int, help="학습 표본을 다시 뽑는 반복 실험용. 검증셋은 그대로 두고 학습 시드도 이 값으로 바꾼다")
+    ap.add_argument("--loss", choices=["answer", "full"], default="answer", help="answer: 정답에만, full: 프롬프트까지 모두 손실을 계산한다")
+    ap.add_argument("--no-eos", action="store_true", help="종료 토큰을 빼고 학습하는 비교 실험용")
     ap.add_argument("--no-merge", action="store_true")
     a = ap.parse_args()
 
@@ -49,7 +51,12 @@ def main():
     def convert(r):
         # 추론 때와 똑같은 프롬프트(Non-thinking)를 만들고, 그 뒤의 정답과 EOS만 학습한다
         prompt = tok.apply_chat_template(r["messages"][:-1], tokenize=False, add_generation_prompt=True, enable_thinking=False)
-        return {"prompt": prompt, "completion": r["messages"][-1]["content"] + tok.eos_token}
+        answer = r["messages"][-1]["content"]
+        if a.no_eos:
+            # 문자열로 넘기면 TRL이 종료 토큰을 다시 붙이므로 토큰과 labels를 직접 만든다
+            ids, k = tok(prompt + answer)["input_ids"], len(tok(prompt)["input_ids"])
+            return {"input_ids": ids, "labels": [-100] * k + ids[k:]}
+        return {"prompt": prompt, "completion": answer + tok.eos_token}
 
     data = [convert(r) for r in rows]
     if a.longest_first:
@@ -62,7 +69,7 @@ def main():
         per_device_train_batch_size=a.batch, per_device_eval_batch_size=a.batch,
         gradient_accumulation_steps=a.accum, shuffle_dataset=not a.longest_first,
         learning_rate=a.lr, lr_scheduler_type="cosine", warmup_steps=a.warmup, bf16=True, max_length=1024,
-        gradient_checkpointing=False, logging_steps=10, save_strategy="no",
+        gradient_checkpointing=False, completion_only_loss=False if a.loss == "full" or a.no_eos else None, logging_steps=10, save_strategy="no",
         eval_strategy="epoch" if a.max_steps < 0 else "no", report_to="none", seed=run_seed)
     trainer = SFTTrainer(
         model=model, args=cfg, train_dataset=train, eval_dataset=val, processing_class=tok,

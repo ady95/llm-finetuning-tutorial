@@ -21,6 +21,7 @@ uv sync --frozen
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `training/merge_adapter.py` | 저장한 어댑터를 기본 모델에 합치기 | 05-6 |
+| `scripts/segment_loss.py`, `scripts/stop_probability.py` | 구간별 손실과 종료 토큰 확률 측정 | 05-3 |
 | `scripts/run_constrained.sh`, `scripts/summarize_constrained.py` | 제약 디코딩 비교와 집계 | 05-6 |
 | `datasets/support/train_v1` | 학습 데이터 1,029건 | |
 | `datasets/support/pilot_v2` | **평가 데이터 193건. 학습에 쓰지 않습니다** | |
@@ -43,6 +44,9 @@ CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_support.py \
 
 # 4. 데이터 양 비교 (3에폭의 워밍업은 50·100·500·1,000건에 각각 1·2·10·20스텝)
 bash scripts/run_data_size.sh 0 "epochs3-n100:100:--warmup 2" "steps375-n100:100:--max-steps 375"
+
+# 손실 범위와 종료 토큰 비교 (05-3)
+GROUP=loss-mask bash scripts/run_data_size.sh 0 "full-n500:500:--warmup 10 --loss full" "noeos-n500:500:--warmup 10 --no-eos"
 
 # 5. 제약 디코딩 비교 (4번에서 만든 어댑터 사용)
 bash scripts/run_constrained.sh 0 "epochs3-n100:outputs/size/epochs3-n100/adapter"
