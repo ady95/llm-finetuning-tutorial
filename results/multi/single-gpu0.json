@@ -1,0 +1,15 @@
+{
+  "strategy": "single",
+  "model": "Qwen/Qwen3.5-4B",
+  "batch": 4,
+  "accum": 2,
+  "gpus": 1,
+  "steps": 189,
+  "train_seconds": 157.8,
+  "peak_gb": {
+    "0": 14.78
+  },
+  "last_loss": [
+    0.00017928796587511896
+  ]
+}

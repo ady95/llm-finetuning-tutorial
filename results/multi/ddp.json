@@ -1,0 +1,16 @@
+{
+  "strategy": "ddp",
+  "model": "Qwen/Qwen3.5-4B",
+  "batch": 4,
+  "accum": 1,
+  "gpus": 2,
+  "steps": 189,
+  "train_seconds": 91.0,
+  "peak_gb": {
+    "0": 14.53,
+    "1": 14.78
+  },
+  "last_loss": [
+    0.00037698212545365093
+  ]
+}

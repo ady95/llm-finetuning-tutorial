@@ -1,0 +1,16 @@
+{
+  "strategy": "split",
+  "model": "Qwen/Qwen3.5-4B",
+  "batch": 4,
+  "accum": 2,
+  "gpus": 2,
+  "steps": 189,
+  "train_seconds": 171.4,
+  "peak_gb": {
+    "0": 7.94,
+    "1": 6.95
+  },
+  "last_loss": [
+    0.00017381132347509264
+  ]
+}

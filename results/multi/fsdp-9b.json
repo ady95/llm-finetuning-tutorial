@@ -1,0 +1,16 @@
+{
+  "strategy": "fsdp",
+  "model": "Qwen/Qwen3.5-9B",
+  "batch": 1,
+  "accum": 4,
+  "gpus": 2,
+  "steps": 25,
+  "train_seconds": 641.7,
+  "peak_gb": {
+    "0": 21.4,
+    "1": 21.38
+  },
+  "last_loss": [
+    0.46905789375305174
+  ]
+}
