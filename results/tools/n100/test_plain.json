@@ -1,0 +1,18 @@
+{
+  "model": "outputs/tools/n100/merged",
+  "set": "test",
+  "condition": "plain",
+  "n": 200,
+  "correct": 0.95,
+  "by_kind": {
+    "call": "108/115",
+    "ask": "44/47",
+    "none": "38/38"
+  },
+  "wrong": {
+    "불러야 하는데 부르지 않음": 7,
+    "부르면 안 되는데 부름": 2,
+    "필요한 값을 묻지 않음": 1
+  },
+  "input_tokens": 1074
+}

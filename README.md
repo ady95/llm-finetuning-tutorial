@@ -26,6 +26,9 @@ uv sync --frozen
 | `scripts/shop_db.py` | 가상 쇼핑몰 DB와 SQL 채점 함수 | 05-4 |
 | `scripts/generate_sql_data.py`, `evaluation/eval_sql.py`, `scripts/summarize_sql.py` | 자연어-SQL 데이터 생성, 평가, 집계 | 05-4 |
 | `datasets/sql` | 자연어-SQL 학습 654건, 시험 150건 | 05-4 |
+| `scripts/tool_defs.py` | 가상 도구 정의와 도구 호출 채점 함수 | 05-5 |
+| `scripts/generate_tool_data.py`, `evaluation/eval_tools.py`, `scripts/summarize_tools.py` | 도구 호출 데이터 생성, 평가, 집계 | 05-5 |
+| `datasets/tools` | 도구 호출 학습 394건, 시험 200건, 학습에 없던 도구 시험 60건 | 05-5 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `evaluation/eval_adapter.py` | 어댑터를 합치지 않고 평가 | 04-3 |
@@ -97,6 +100,11 @@ CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_style.py --model outputs/st
 CUDA_VISIBLE_DEVICES=0 uv run python training/train_lora.py --data datasets/sql/sft.jsonl --style raw --max-length 2048 \
   --n-pool 600 --n-train 600 --warmup 10 --out outputs/sql-n600
 CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_sql.py --model outputs/sql-n600/merged --conditions schema --out results/my-sql
+
+# 도구 호출 (05-5). 도구 정의가 길어 한 번에 1건씩 넣는다
+CUDA_VISIBLE_DEVICES=0 uv run python training/train_lora.py --data datasets/tools/sft.jsonl --style raw --max-length 2048 \
+  --batch 1 --accum 8 --n-pool 350 --n-train 350 --warmup 5 --out outputs/tools-n350
+CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_tools.py --model outputs/tools-n350/merged --conditions plain --out results/my-tools
 
 # 5. 제약 디코딩 비교 (4번에서 만든 어댑터 사용)
 bash scripts/run_constrained.sh 0 "epochs3-n100:outputs/size/epochs3-n100/adapter"

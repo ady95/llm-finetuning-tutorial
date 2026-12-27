@@ -1,0 +1,17 @@
+{
+  "model": "outputs/tools/n30-s2/merged",
+  "set": "library",
+  "condition": "plain",
+  "n": 60,
+  "correct": 0.867,
+  "by_kind": {
+    "call": "38/38",
+    "ask": "5/12",
+    "none": "9/10"
+  },
+  "wrong": {
+    "부르면 안 되는데 부름": 7,
+    "필요한 값을 묻지 않음": 1
+  },
+  "input_tokens": 517
+}

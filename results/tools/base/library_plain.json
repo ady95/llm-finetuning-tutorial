@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "set": "library",
+  "condition": "plain",
+  "n": 60,
+  "correct": 0.883,
+  "by_kind": {
+    "call": "35/38",
+    "ask": "8/12",
+    "none": "10/10"
+  },
+  "wrong": {
+    "인자가 다름": 3,
+    "부르면 안 되는데 부름": 4
+  },
+  "input_tokens": 517
+}

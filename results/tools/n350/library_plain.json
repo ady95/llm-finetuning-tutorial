@@ -1,0 +1,16 @@
+{
+  "model": "outputs/tools/n350/merged",
+  "set": "library",
+  "condition": "plain",
+  "n": 60,
+  "correct": 0.983,
+  "by_kind": {
+    "call": "38/38",
+    "ask": "11/12",
+    "none": "10/10"
+  },
+  "wrong": {
+    "부르면 안 되는데 부름": 1
+  },
+  "input_tokens": 517
+}

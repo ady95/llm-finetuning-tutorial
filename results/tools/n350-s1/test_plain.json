@@ -1,0 +1,18 @@
+{
+  "model": "outputs/tools/n350-s1/merged",
+  "set": "test",
+  "condition": "plain",
+  "n": 200,
+  "correct": 0.97,
+  "by_kind": {
+    "call": "113/115",
+    "ask": "43/47",
+    "none": "38/38"
+  },
+  "wrong": {
+    "다른 도구를 부름": 1,
+    "필요한 값을 묻지 않음": 4,
+    "불러야 하는데 부르지 않음": 1
+  },
+  "input_tokens": 1074
+}
