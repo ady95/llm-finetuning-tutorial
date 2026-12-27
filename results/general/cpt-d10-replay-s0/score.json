@@ -1,0 +1,23 @@
+{
+  "model": "outputs/policy/cpt-d10-replay-s0/merged",
+  "kmmlu": 43.5,
+  "kmmlu_n": 480,
+  "kmmlu_no_letter": 0,
+  "kmmlu_by_subject": {
+    "Korean-History": 20.0,
+    "Law": 17.5,
+    "Economics": 52.5,
+    "Biology": 32.5,
+    "Chemistry": 40.0,
+    "Computer-Science": 70.0,
+    "Education": 57.5,
+    "Health": 65.0,
+    "Marketing": 55.0,
+    "Psychology": 27.5,
+    "Patent": 40.0,
+    "Food-Processing": 45.0
+  },
+  "chat_leak": 0,
+  "chat_mean_chars": 703,
+  "chat_short": 1
+}

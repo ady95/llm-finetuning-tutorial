@@ -1,0 +1,23 @@
+{
+  "model": "outputs/general-tmp",
+  "kmmlu": 44.2,
+  "kmmlu_n": 480,
+  "kmmlu_no_letter": 0,
+  "kmmlu_by_subject": {
+    "Korean-History": 30.0,
+    "Law": 10.0,
+    "Economics": 60.0,
+    "Biology": 27.5,
+    "Chemistry": 45.0,
+    "Computer-Science": 80.0,
+    "Education": 62.5,
+    "Health": 67.5,
+    "Marketing": 52.5,
+    "Psychology": 27.5,
+    "Patent": 27.5,
+    "Food-Processing": 40.0
+  },
+  "chat_leak": 0,
+  "chat_mean_chars": 642,
+  "chat_short": 1
+}

@@ -24,9 +24,11 @@ def main():
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--epochs", type=float, default=10)
     ap.add_argument("--batch", type=int, default=8)
+    ap.add_argument("--accum", type=int, default=1, help="긴 글이 섞여 메모리가 모자라면 batch를 줄이고 이 값을 늘린다")
     ap.add_argument("--lr", type=float, default=2e-4)
     ap.add_argument("--rank", type=int, default=16)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--checkpointing", action="store_true", help="중간 계산값을 버렸다가 다시 계산해 메모리를 아낀다")
     ap.add_argument("--full", action="store_true", help="LoRA 없이 언어 모델의 모든 파라미터를 학습한다 (작은 모델용)")
     a = ap.parse_args()
     tok = AutoTokenizer.from_pretrained(a.model)
@@ -43,7 +45,7 @@ def main():
         peft_config=None if a.full else LoraConfig(r=a.rank, lora_alpha=a.rank * 2, lora_dropout=0.05, target_modules=TARGETS, task_type="CAUSAL_LM"),
         args=SFTConfig(
             output_dir=str(a.out / "trainer"), dataset_text_field="text", num_train_epochs=a.epochs, learning_rate=a.lr, lr_scheduler_type="cosine",
-            warmup_steps=20, per_device_train_batch_size=a.batch, max_length=1024, bf16=True, gradient_checkpointing=False,
+            warmup_steps=20, per_device_train_batch_size=a.batch, gradient_accumulation_steps=a.accum, max_length=1024, bf16=True, gradient_checkpointing=a.checkpointing,
             logging_steps=10, save_strategy="no", report_to="none", seed=a.seed))
     b = next(iter(trainer.get_train_dataloader()))
     print("MASK 학습 대상:", repr(tok.decode(b["input_ids"][0][b["labels"][0] != -100])))

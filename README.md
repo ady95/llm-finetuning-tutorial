@@ -40,6 +40,8 @@ uv sync --frozen
 | `training/train_cpt.py` | 원문만 읽히는 추가 사전학습. `--full`은 전체 학습 | 06-2, 06-3 |
 | `evaluation/eval_policy.py` | 외운 규정을 여섯 가지 방식으로 시험 | 06-1 ~ 06-3 |
 | `evaluation/eval_rag.py` | 프롬프트, RAG, 파인튜닝 비교 | 06-4 |
+| `evaluation/eval_general.py` | 파인튜닝 뒤에도 원래 능력이 남아 있는지 시험. KMMLU 문제는 실행할 때 내려받습니다 | 06-5 |
+| `scripts/build_general_replay.py` | 업무 데이터에 섞을 일반 대화 생성 | 06-5 |
 | `scripts/collect_preferences.py`, `scripts/check_pairs.py` | 모델의 실제 오류로 선호 데이터를 만들고 점검 | 07-2 |
 | `training/rewards.py`, `tests/test_rewards.py` | 보상함수와 학습 전 시험 (GPU 없이 실행) | 08-3 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |

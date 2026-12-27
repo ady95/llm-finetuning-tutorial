@@ -1,0 +1,23 @@
+{
+  "model": "outputs/policy/tmp-sft-mix-2",
+  "kmmlu": 42.9,
+  "kmmlu_n": 480,
+  "kmmlu_no_letter": 0,
+  "kmmlu_by_subject": {
+    "Korean-History": 30.0,
+    "Law": 17.5,
+    "Economics": 65.0,
+    "Biology": 22.5,
+    "Chemistry": 35.0,
+    "Computer-Science": 77.5,
+    "Education": 55.0,
+    "Health": 57.5,
+    "Marketing": 47.5,
+    "Psychology": 27.5,
+    "Patent": 32.5,
+    "Food-Processing": 47.5
+  },
+  "chat_leak": 0,
+  "chat_mean_chars": 432,
+  "chat_short": 4
+}

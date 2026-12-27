@@ -1,0 +1,2402 @@
+[
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "제공된 문장은 《삼국사기》에 기록된 **백제"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "제공된 문맥은 1926 년 동아일보 기고문"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "문맥을 분석해 보면, ㉠과 ㉡"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "제공된 문맥은 《삼국지 위서 동이전》에"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "B"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "제공된 문장은 《삼국사기》에 기록된 **백제"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "제공된 설명은 백제 근초고왕이 41년 겨울"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "청원경찰법령 (청원경찰법) 에 따르면, 청원"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "청원경찰법령에 따르면 청원주 (청원경찰의 소속"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "청원경찰법 제 2 조에 따르면, 청원경찰은 청"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "경비업법 제 69 조에 따르면, 기계경비업"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "경비업법령상 용어 정의를 살펴보면, A, B"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "경비업법 제 44 조에 따라 경비업 허가를 받은"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "청원경찰법령 (청원경찰법 및 청원경찰규정"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "청원경찰의 교육과목 및 시간은 「청원경찰법」 제"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "청원경찰법 제 14 조에 따르면, 청원경찰이"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "경비업법령에 따르면, 경비원은 근무 중 공격적인 용도로"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "경비업법령에 따른 정답은 **D**입니다.\n\n"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "청원경찰법령 (청원경찰법) 에 따르면, 청원"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "청원경찰법령 (청원경찰법) 에 따르면, 청원"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "정답: B"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "청원경찰법령에 따르면, 청원주가 지방경찰청장에게"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "청원경찰법령에 따르면, 청원경찰 배치를 받으려는 자"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "손익계산서에서 매출액은 총매출액에서 매출할인"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "손익의 결산정리사항에서 각 항목의 회계처리를"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: A"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "사과나무 붉은별무늬병균 (Gymnospor"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "피자식물 (Pisum sativum) 의 소포자"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Biology",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "플라스미드의 안정성 (Stability) 은 일반적으로 플라스미드를"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "정답: A"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "C4H8의 이성질체 개수는 6개입니다.\n\n"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "EDTA 적정에서의 당량점에서의 금속 이온 농도 $["
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "KNO3는 1:1 비율로 해리되어 K+ 이"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "전기분석법의 특징을 살펴보면, 기기장치가 상대적으로 저렴하고 (A"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "-0.9"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "일반 산화환원 지시약 (예: 디메틸프탈"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "Ag3PO4의 용해도 곱 (Ksp) 식은 ["
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "정답: A"
+},
+{
+"subject": "Chemistry",
+"answer": "A",
+"output": "원자흡수분광법 (AAS) 에서 분석 결과에 영향을"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "CH3COOH의 이온화 평형식은 CH3COOH"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "A"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "평생교육법 제 24 조에 따르면, 학교 부설 평생"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "정답: A"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "허쉬와 블랜차드의 상황적 리더십 이론에 따르면, 구성"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "의료의 질 (Quality of Care) 의 구성 요소 중 **접근성"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "직무평가 방법 중 요소비교법 (Element Comparison Method) 은 직무"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "거래적 리더십은 구성원의 성과에 따라 보상을 주고받는 교환 관계"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "CRM 마케팅 캠페인의 실행 단계는 주로 캠페인"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "직무중심 보상은 특정 직무의 가치에 따라 보상을 결정하므로"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "타이드만과 오하라의 진로의사결정 이론은 진로"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "TCI 검사에서 기질척도 (Stimulus Seeking, Risk Avoid"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "임금기금설 (Wage-Fund Theory) 은 19"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "직무분석의 자료수집과 분석 단계는 주로 현직자나"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "민법상 기간 계산의 원칙에 따라, 기간의 시작점은 그 날"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "A"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "특허법 및 특허청의 실체심사 기준에 따라 각 보"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "민법상 대리권은 원대리인이 본인을 대신하여 행할"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "A"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "특허법 및 관련 판례에 따라 각 선택지를 분석해"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "특허법 제135조 (권리범위확인심판"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "특허법 제 69 조에 따르면, 특허발명을 실시하기"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "특허법 및 관련 판례에 따라 각 보기를 분석해 보면 다음과"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "민법 제104조 (불공정한 법률행위"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "특허법 제128조는 손해배상액의 산정"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "특허법상 허가 등에 따른 특허권의 존속기간 연장제도에 관한"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "특허법 및 판례에 따르면, 후출원 특허발명이 선"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "특허법 제 10 조에 따르면, 특허를 받을 수 있는"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "특허심결취소소송에서 기술심리관의 지위와"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "정정심판의 청구 가능 조건과 한계를 살펴보면, 특허권"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "특허법 제 195 조 (보정명령) 및"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "표현대리에 관한 법리 중, 표현대리가 성립하면 본인은"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "특허법 제 11 조 (복수당사자의 대표)"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "파래속 (Enteromorpha) 은 녹조류로, 생활사"
+},
+{
+"subject": "Food-Processing",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "A",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+}
+]
