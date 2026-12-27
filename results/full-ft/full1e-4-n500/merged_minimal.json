@@ -1,0 +1,24 @@
+{
+  "model": "outputs/full-ft/full1e-4-n500/merged",
+  "condition": "minimal",
+  "n": 193,
+  "seconds": 1.5,
+  "json_strict": 1.0,
+  "schema": 1.0,
+  "exact": 0.44,
+  "field:intent": 0.782,
+  "field:payment_status": 0.824,
+  "field:delivery_status": 0.715,
+  "field:order_id": 1.0,
+  "field:required_action": 0.736,
+  "field:human_review": 0.829,
+  "invented_id": "0/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "51/109",
+    "partial_order_id": "7/19",
+    "revision": "14/31",
+    "two_intents": "13/34"
+  },
+  "mean_output_tokens": 41.6
+}

@@ -1,0 +1,24 @@
+{
+  "model": "outputs/full-ft/lora-n500-s1/merged",
+  "condition": "minimal",
+  "n": 193,
+  "seconds": 1.4,
+  "json_strict": 1.0,
+  "schema": 0.938,
+  "exact": 0.813,
+  "field:intent": 0.969,
+  "field:payment_status": 0.953,
+  "field:delivery_status": 0.933,
+  "field:order_id": 0.948,
+  "field:required_action": 0.891,
+  "field:human_review": 0.984,
+  "invented_id": "10/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "97/109",
+    "partial_order_id": "5/19",
+    "revision": "25/31",
+    "two_intents": "30/34"
+  },
+  "mean_output_tokens": 42.2
+}

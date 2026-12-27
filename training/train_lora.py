@@ -13,10 +13,17 @@ from trl import SFTConfig, SFTTrainer
 
 # 언어 모델 부분의 어텐션·선형 어텐션·MLP에만 LoRA를 붙인다 (비전 인코더 제외)
 TARGETS = r".*language_model\.layers\.\d+\..*\.(q_proj|k_proj|v_proj|o_proj|in_proj_qkv|in_proj_z|out_proj|gate_proj|up_proj|down_proj)"
+# 붙일 층을 바꿔 보는 비교 실험용. qv는 예제에서 흔히 보는 설정이다
+PARTS = {"all": TARGETS,
+         "attn": r".*language_model\.layers\.\d+\..*\.(q_proj|k_proj|v_proj|o_proj|in_proj_qkv|in_proj_z|out_proj)",
+         "mlp": r".*language_model\.layers\.\d+\..*\.(gate_proj|up_proj|down_proj)",
+         "qv": r".*language_model\.layers\.\d+\..*\.(q_proj|v_proj)"}
 
 
 def restyle(answer, style, rng):
-    """정답 JSON의 내용은 그대로 두고 표기만 바꾼다."""
+    """정답 JSON의 내용은 그대로 두고 표기만 바꾼다. raw는 JSON이 아닌 정답을 그대로 쓴다."""
+    if style == "raw":
+        return answer
     o = json.loads(answer)
     if style == "mixed":
         # 예시마다 들여쓰기와 필드 순서가 제각각인 데이터를 흉내 낸다
@@ -52,11 +59,14 @@ def main():
     ap.add_argument("--sample-seed", type=int, help="학습 표본을 다시 뽑는 반복 실험용. 검증셋은 그대로 두고 학습 시드도 이 값으로 바꾼다")
     ap.add_argument("--loss", choices=["answer", "full"], default="answer", help="answer: 정답에만, full: 프롬프트까지 모두 손실을 계산한다")
     ap.add_argument("--no-eos", action="store_true", help="종료 토큰을 빼고 학습하는 비교 실험용")
-    ap.add_argument("--style", choices=["compact", "pretty", "mixed", "omit-null", "action-first"], default="compact", help="정답 JSON의 표기 방식")
+    ap.add_argument("--style", choices=["compact", "pretty", "mixed", "omit-null", "action-first", "raw"], default="compact", help="정답 JSON의 표기 방식. 정답이 JSON이 아니면 raw")
     ap.add_argument("--rare", default="", help="쏠린 데이터 실험용. 쉼표로 적은 처리 유형을 각각 --rare-keep건만 남기고 나머지는 다른 유형으로 채운다")
     ap.add_argument("--rare-keep", type=int, default=5)
     ap.add_argument("--variant", choices=["lora", "dora", "rslora", "pissa"], default="lora")
     ap.add_argument("--qlora", action="store_true", help="기본 모델을 4bit(NF4)로 불러와 학습한다")
+    ap.add_argument("--full", action="store_true", help="LoRA 없이 언어 모델의 모든 파라미터를 학습한다 (작은 모델용)")
+    ap.add_argument("--targets", choices=list(PARTS), default="all")
+    ap.add_argument("--max-length", type=int, default=1024, help="이보다 긴 예시는 뒤가 잘린다. 도구 정의처럼 프롬프트가 길면 늘린다")
     ap.add_argument("--no-merge", action="store_true")
     a = ap.parse_args()
 
@@ -82,7 +92,7 @@ def main():
 
     def convert(r):
         # 추론 때와 똑같은 프롬프트(Non-thinking)를 만들고, 그 뒤의 정답과 EOS만 학습한다
-        prompt = tok.apply_chat_template(r["messages"][:-1], tokenize=False, add_generation_prompt=True, enable_thinking=False)
+        prompt = tok.apply_chat_template(r["messages"][:-1], tools=r.get("tools"), tokenize=False, add_generation_prompt=True, enable_thinking=False)
         answer = restyle(r["messages"][-1]["content"], a.style, style_rng)
         if a.no_eos:
             # 문자열로 넘기면 TRL이 종료 토큰을 다시 붙이므로 토큰과 labels를 직접 만든다
@@ -97,19 +107,23 @@ def main():
 
     quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_use_double_quant=True,
                                bnb_4bit_compute_dtype=torch.bfloat16) if a.qlora else None
-    model = AutoModelForImageTextToText.from_pretrained(a.model, dtype=torch.bfloat16, device_map={"": 0}, quantization_config=quant)
+    model = AutoModelForImageTextToText.from_pretrained(a.model, dtype=torch.float32 if a.full else torch.bfloat16, device_map={"": 0}, quantization_config=quant)
+    if a.full:
+        # 작은 업데이트가 반올림으로 사라지지 않게 가중치는 32bit로 두고, 이미지 인코더는 얼린다
+        for n, p in model.named_parameters():
+            p.requires_grad = "visual" not in n
     variant = {"dora": {"use_dora": True}, "rslora": {"use_rslora": True}, "pissa": {"init_lora_weights": "pissa"}}.get(a.variant, {})
     cfg = SFTConfig(
         output_dir=str(a.out / "trainer"), num_train_epochs=a.epochs, max_steps=a.max_steps,
         per_device_train_batch_size=a.batch, per_device_eval_batch_size=a.batch,
         gradient_accumulation_steps=a.accum, shuffle_dataset=not a.longest_first,
-        learning_rate=a.lr, lr_scheduler_type="cosine", warmup_steps=a.warmup, bf16=True, max_length=1024,
+        learning_rate=a.lr, lr_scheduler_type="cosine", warmup_steps=a.warmup, bf16=True, max_length=a.max_length,
         gradient_checkpointing=False, completion_only_loss=False if a.loss == "full" or a.no_eos else None, logging_steps=10, save_strategy="no",
         eval_strategy="epoch" if a.max_steps < 0 else "no", report_to="none", seed=run_seed)
     trainer = SFTTrainer(
         model=model, args=cfg, train_dataset=train, eval_dataset=val, processing_class=tok,
-        peft_config=LoraConfig(r=a.rank, lora_alpha=a.alpha, lora_dropout=0.05, target_modules=TARGETS, task_type="CAUSAL_LM", **variant))
-    trainer.model.print_trainable_parameters()
+        peft_config=None if a.full else LoraConfig(r=a.rank, lora_alpha=a.alpha, lora_dropout=0.05, target_modules=PARTS[a.targets], task_type="CAUSAL_LM", **variant))
+    print("학습 파라미터:", f"{sum(p.numel() for p in trainer.model.parameters() if p.requires_grad):,}", "/", f"{sum(p.numel() for p in trainer.model.parameters()):,}")
 
     # 손실이 정답 부분에만 걸리는지 눈으로 확인
     b = next(iter(trainer.get_train_dataloader()))
@@ -123,7 +137,8 @@ def main():
     info = {**{k: (str(v) if isinstance(v, Path) else v) for k, v in vars(a).items()}, "n_train_actual": len(train), "train_ids": [r["id"] for r in rows[:a.n_train]],
             "n_val": len(val), "train_seconds": round(time.time() - t, 1), "steps": trainer.state.global_step,
             "peak_vram_gb": round(torch.cuda.max_memory_allocated() / 2**30, 2), "log": trainer.state.log_history}
-    trainer.save_model(str(a.out / "adapter"))
+    if not a.full:
+        trainer.save_model(str(a.out / "adapter"))
     (a.out / "train_info.json").write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
     print("RESULT", json.dumps({k: v for k, v in info.items() if k != "log"}, ensure_ascii=False))
     if not a.no_merge:
@@ -135,7 +150,10 @@ def main():
             torch.cuda.empty_cache()
             base = AutoModelForImageTextToText.from_pretrained(a.model, dtype=torch.bfloat16, device_map={"": 0})
             merged = PeftModel.from_pretrained(base, str(a.out / "adapter"))
-        merged.merge_and_unload().save_pretrained(str(a.out / "merged"))
+        if a.full:
+            merged.to(torch.bfloat16).save_pretrained(str(a.out / "merged"))
+        else:
+            merged.merge_and_unload().save_pretrained(str(a.out / "merged"))
         tok.save_pretrained(str(a.out / "merged"))
 
 

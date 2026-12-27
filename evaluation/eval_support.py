@@ -144,6 +144,7 @@ def main():
     ap.add_argument("--fill-null", action="store_true", help="출력에서 빠진 필드를 null로 채운 뒤 채점한다")
     ap.add_argument("--exclude", type=Path, help="train_info.json. 여기 적힌 학습 데이터를 빼고 평가한다")
     ap.add_argument("--max-num-seqs", type=int, default=256, help="동시에 처리할 요청 수. 큰 모델에서 메모리가 모자라면 줄인다")
+    ap.add_argument("--only", type=Path, help="train_info.json. 여기 적힌 학습 데이터만 채점한다 (암기 확인용)")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--out", type=Path, default=ROOT / "results/baseline")
     a = ap.parse_args()
@@ -155,6 +156,9 @@ def main():
     if a.exclude:
         used = set(json.loads(a.exclude.read_text(encoding="utf-8"))["train_ids"])
         rows = [r for r in rows if r["id"] not in used]
+    if a.only:
+        used = set(json.loads(a.only.read_text(encoding="utf-8"))["train_ids"])
+        rows = [r for r in rows if r["id"] in used]
     system = load(Path(a.data).with_name("sft.jsonl"))[0]["messages"][0]["content"]
     shots = fewshots(a.shots)
     llm = LLM(a.model, max_model_len=8192, gpu_memory_utilization=0.85, seed=0, max_num_seqs=a.max_num_seqs, limit_mm_per_prompt={"image": 0, "video": 0})

@@ -17,7 +17,7 @@ uv sync --frozen
 | 경로 | 내용 | 책 |
 |---|---|---|
 | `scripts/generate_support_data.py` | 합성 데이터 생성과 자동 검증 | 03-5, 03-6 |
-| `training/train_lora.py` | LoRA SFT | 04-2, 04-4 |
+| `training/train_lora.py` | LoRA SFT. `--full`은 전체 학습, `--qlora`는 4bit 학습 | 04-1 ~ 04-6 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `evaluation/eval_adapter.py` | 어댑터를 합치지 않고 평가 | 04-3 |
@@ -67,6 +67,15 @@ GROUP=lora-variants bash scripts/run_data_size.sh 0 "dora-n500:500:--warmup 10 -
 
 # QLoRA (04-3). 9B는 평가할 때 EVAL_ARGS="--max-num-seqs 64"가 필요하다
 GROUP=qlora bash scripts/run_data_size.sh 0 "qlora-n500:500:--warmup 10 --qlora"
+
+# 모델 전체 학습 (04-1). 0.8B도 최대 VRAM 약 16GB가 필요하다
+GROUP=full-ft bash scripts/run_data_size.sh 0 "full5e-6-n500:500:--model Qwen/Qwen3.5-0.8B --warmup 10 --full --lr 5e-6"
+
+# 암기 확인 (04-1). 학습에 쓴 50건만 채점한다
+CUDA_VISIBLE_DEVICES=0 uv run python training/train_lora.py --model Qwen/Qwen3.5-0.8B --data datasets/support/train_v1/sft.jsonl \
+  --out outputs/memo --n-train 50 --warmup 2 --full --lr 2e-5 --epochs 20
+CUDA_VISIBLE_DEVICES=0 uv run python evaluation/eval_support.py --model outputs/memo/merged --conditions minimal \
+  --data datasets/support/train_v1/scenarios.jsonl --only outputs/memo/train_info.json --out results/my-memo
 
 # 5. 제약 디코딩 비교 (4번에서 만든 어댑터 사용)
 bash scripts/run_constrained.sh 0 "epochs3-n100:outputs/size/epochs3-n100/adapter"
