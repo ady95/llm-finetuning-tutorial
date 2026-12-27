@@ -8,7 +8,7 @@ from pathlib import Path
 import torch
 from datasets import Dataset
 from peft import LoraConfig
-from transformers import AutoModelForImageTextToText, AutoTokenizer
+from transformers import AutoModelForImageTextToText, AutoTokenizer, set_seed
 from trl import SFTConfig, SFTTrainer
 
 # 언어 모델 부분의 어텐션·선형 어텐션·MLP에만 LoRA를 붙인다 (비전 인코더 제외)
@@ -32,12 +32,19 @@ def main():
     ap.add_argument("--rank", type=int, default=16)
     ap.add_argument("--alpha", type=int, default=32)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--sample-seed", type=int, help="학습 표본을 다시 뽑는 반복 실험용. 검증셋은 그대로 두고 학습 시드도 이 값으로 바꾼다")
     ap.add_argument("--no-merge", action="store_true")
     a = ap.parse_args()
 
     tok = AutoTokenizer.from_pretrained(a.model)
     rows = [json.loads(l) for l in open(a.data, encoding="utf-8")]
     random.Random(a.seed).shuffle(rows)
+    run_seed = a.seed
+    if a.sample_seed is not None:
+        run_seed, pool = a.sample_seed, rows[:a.n_pool]
+        random.Random(run_seed).shuffle(pool)
+        rows[:a.n_pool] = pool
+    set_seed(run_seed)
 
     def convert(r):
         # 추론 때와 똑같은 프롬프트(Non-thinking)를 만들고, 그 뒤의 정답과 EOS만 학습한다
@@ -56,7 +63,7 @@ def main():
         gradient_accumulation_steps=a.accum, shuffle_dataset=not a.longest_first,
         learning_rate=a.lr, lr_scheduler_type="cosine", warmup_steps=a.warmup, bf16=True, max_length=1024,
         gradient_checkpointing=False, logging_steps=10, save_strategy="no",
-        eval_strategy="epoch" if a.max_steps < 0 else "no", report_to="none", seed=a.seed)
+        eval_strategy="epoch" if a.max_steps < 0 else "no", report_to="none", seed=run_seed)
     trainer = SFTTrainer(
         model=model, args=cfg, train_dataset=train, eval_dataset=val, processing_class=tok,
         peft_config=LoraConfig(r=a.rank, lora_alpha=a.alpha, lora_dropout=0.05, target_modules=TARGETS, task_type="CAUSAL_LM"))
@@ -71,7 +78,7 @@ def main():
     torch.cuda.reset_peak_memory_stats()
     t = time.time()
     trainer.train()
-    info = {**{k: (str(v) if isinstance(v, Path) else v) for k, v in vars(a).items()}, "n_train_actual": len(train),
+    info = {**{k: (str(v) if isinstance(v, Path) else v) for k, v in vars(a).items()}, "n_train_actual": len(train), "train_ids": [r["id"] for r in rows[:a.n_train]],
             "n_val": len(val), "train_seconds": round(time.time() - t, 1), "steps": trainer.state.global_step,
             "peak_vram_gb": round(torch.cuda.max_memory_allocated() / 2**30, 2), "log": trainer.state.log_history}
     trainer.save_model(str(a.out / "adapter"))
