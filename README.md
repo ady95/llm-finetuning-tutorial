@@ -20,6 +20,7 @@ uv sync --frozen
 | `training/train_lora.py` | LoRA SFT | 04-2, 04-4 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
+| `evaluation/eval_adapter.py` | 어댑터를 합치지 않고 평가 | 04-3 |
 | `evaluation/eval_template.py` | 학습 때와 다른 프롬프트 형식으로 평가 | 03-4 |
 | `training/merge_adapter.py` | 저장한 어댑터를 기본 모델에 합치기 | 05-6 |
 | `scripts/summarize_lora.py` | 학습률, Rank, Alpha, LoRA 변형 비교 집계 | 04-5, 04-6 |
@@ -63,6 +64,9 @@ GROUP=lora-hparams bash scripts/run_data_size.sh 0 "lr5e-5-n500:500:--warmup 10 
 
 # LoRA 변형 비교 (04-6). DoRA는 24GB에서 배치 2가 필요하다
 GROUP=lora-variants bash scripts/run_data_size.sh 0 "dora-n500:500:--warmup 10 --variant dora --batch 2 --accum 4" "pissa-lr5e-5-n500:500:--warmup 10 --variant pissa --lr 5e-5"
+
+# QLoRA (04-3). 9B는 평가할 때 EVAL_ARGS="--max-num-seqs 64"가 필요하다
+GROUP=qlora bash scripts/run_data_size.sh 0 "qlora-n500:500:--warmup 10 --qlora"
 
 # 5. 제약 디코딩 비교 (4번에서 만든 어댑터 사용)
 bash scripts/run_constrained.sh 0 "epochs3-n100:outputs/size/epochs3-n100/adapter"

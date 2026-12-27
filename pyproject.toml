@@ -3,6 +3,7 @@ name = "llm-finetuning-tutorial"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "bitsandbytes>=0.51.0",
     "datasets>=5.2.0",
     "peft>=0.22.0",
     "trl>=1.20.0",

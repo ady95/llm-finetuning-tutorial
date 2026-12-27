@@ -1,0 +1,23 @@
+{
+  "adapter": "outputs/qlora/qlora-n500/adapter",
+  "load_4bit": true,
+  "n": 193,
+  "peak_vram_gb": 4.44,
+  "json_strict": 1.0,
+  "schema": 0.969,
+  "exact": 0.922,
+  "field:intent": 0.959,
+  "field:payment_status": 0.99,
+  "field:delivery_status": 0.984,
+  "field:order_id": 0.995,
+  "field:required_action": 0.964,
+  "field:human_review": 0.995,
+  "invented_id": "1/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "103/109",
+    "partial_order_id": "16/19",
+    "revision": "30/31",
+    "two_intents": "29/34"
+  }
+}

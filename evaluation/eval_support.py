@@ -143,6 +143,7 @@ def main():
     ap.add_argument("--shard", default="0/1", help="i/k: 데이터를 k개로 나눈 i번째만 실행 (GPU별 분할용)")
     ap.add_argument("--fill-null", action="store_true", help="출력에서 빠진 필드를 null로 채운 뒤 채점한다")
     ap.add_argument("--exclude", type=Path, help="train_info.json. 여기 적힌 학습 데이터를 빼고 평가한다")
+    ap.add_argument("--max-num-seqs", type=int, default=256, help="동시에 처리할 요청 수. 큰 모델에서 메모리가 모자라면 줄인다")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--out", type=Path, default=ROOT / "results/baseline")
     a = ap.parse_args()
@@ -156,7 +157,7 @@ def main():
         rows = [r for r in rows if r["id"] not in used]
     system = load(Path(a.data).with_name("sft.jsonl"))[0]["messages"][0]["content"]
     shots = fewshots(a.shots)
-    llm = LLM(a.model, max_model_len=8192, gpu_memory_utilization=0.85, seed=0, limit_mm_per_prompt={"image": 0, "video": 0})
+    llm = LLM(a.model, max_model_len=8192, gpu_memory_utilization=0.85, seed=0, max_num_seqs=a.max_num_seqs, limit_mm_per_prompt={"image": 0, "video": 0})
     a.out.mkdir(parents=True, exist_ok=True)
     for c in a.conditions.split(","):
         prompt, _, mode = ("fewshot_schema" if c == "constrained" else c).partition("_")
