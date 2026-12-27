@@ -16,6 +16,7 @@ uv sync --frozen
 
 | 경로 | 내용 | 책 |
 |---|---|---|
+| `scripts/measure_arithmetic.py` | 자릿수별 계산 정확도 측정 | 01-4 |
 | `scripts/check_gpu.py` | GPU 확인 | 02-2 |
 | `scripts/measure_memory.py` | 학습 메모리와 속도 측정 | 02-1 |
 | `training/train_unsloth.py` | Unsloth로 같은 학습 실행 (별도 환경 필요) | 02-4 |
