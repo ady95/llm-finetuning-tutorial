@@ -55,12 +55,15 @@ uv sync --frozen
 | `evaluation/compare_runs.py` | 두 평가 결과를 비교해 새 모델의 합격 여부 판정 (GPU 없이 실행) | 10-1 |
 | `evaluation/eval_adapter.py` | 어댑터를 합치지 않고 평가 | 04-3 |
 | `evaluation/eval_template.py` | 학습 때와 다른 프롬프트 형식으로 평가 | 03-4 |
+| `evaluation/eval_math.py` | 계산 문제의 형식과 정답을 유형별로 채점 | 08-5 |
 | `training/merge_adapter.py` | 저장한 어댑터를 기본 모델에 합치기 | 05-6 |
+| `training/train_grpo_math.py` | 형식만 채점할 때와 정답까지 채점할 때를 비교하는 GRPO | 08-5 |
 | `scripts/summarize_lora.py` | 학습률, Rank, Alpha, LoRA 변형 비교 집계 | 04-5, 04-6 |
 | `scripts/summarize_data_quality.py` | 쏠린 학습 데이터와 평가 데이터 비교 집계 | 03-5 |
 | `scripts/summarize_json_style.py` | 정답 JSON의 표기 방식 비교 집계 | 05-2 |
 | `scripts/segment_loss.py`, `scripts/stop_probability.py` | 구간별 손실과 종료 토큰 확률 측정 | 05-3 |
 | `scripts/run_constrained.sh`, `scripts/summarize_constrained.py` | 제약 디코딩 비교와 집계 | 05-6 |
+| `scripts/generate_math_data.py` | 단계별 계산 문제와 정답을 코드로 생성 | 08-5 |
 | `datasets/support/train_v1` | 학습 데이터 1,029건 | |
 | `datasets/support/pilot_v2` | **평가 데이터 193건. 학습에 쓰지 않습니다** | |
 | `datasets/support/pilot` | 1차 시범 데이터 194건. Few-shot 예시용 | |

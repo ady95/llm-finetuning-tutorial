@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "n": 200,
+  "format": 0.0,
+  "right": 1.5,
+  "mean_chars": 297,
+  "by_kind": {
+    "cart": 2.5,
+    "count": 0.0,
+    "tank": 5.0,
+    "line": 0.0,
+    "reverse": 0.0
+  }
+}

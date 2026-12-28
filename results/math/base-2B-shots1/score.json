@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen3.5-2B",
+  "shots": 1,
+  "n": 200,
+  "format": 52.0,
+  "right": 15.5,
+  "last_right": 25.5,
+  "mean_chars": 253,
+  "last_right_by_kind": {
+    "cart": 82.5,
+    "count": 2.5,
+    "tank": 25.0,
+    "line": 17.5,
+    "reverse": 0.0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "outputs/math/format-s0/merged",
+  "shots": 0,
+  "n": 200,
+  "format": 99.0,
+  "right": 2.5,
+  "last_right": 2.5,
+  "mean_chars": 91,
+  "last_right_by_kind": {
+    "cart": 10.0,
+    "count": 0.0,
+    "tank": 0.0,
+    "line": 2.5,
+    "reverse": 0.0
+  }
+}
