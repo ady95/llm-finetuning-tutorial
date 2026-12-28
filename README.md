@@ -67,6 +67,7 @@ uv sync --frozen
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `scripts/check_new_model.py` | 새 모델의 종료 토큰, 크기, LoRA가 붙는 층을 가중치 없이 점검 | 부록 F |
 | `evaluation/compare_runs.py` | 두 평가 결과를 비교해 새 모델의 합격 여부 판정 (GPU 없이 실행) | 10-1 |
+| `evaluation/eval_server.py`, `results/deploy` | OpenAI 호환 서버(vLLM, llama.cpp)의 정답률, 처리량, 지연 시간 측정 | 10-3, 10-4 |
 | `scripts/mask_pii.py` | 문의에서 연락처와 번호 지우기 (GPU 없이 실행) | 10-5 |
 | `evaluation/watch_drift.py` | 두 기간의 답을 비교해 문의의 변화 알리기 (GPU 없이 실행) | 10-5 |
 | `evaluation/eval_adapter.py` | 어댑터를 합치지 않고 평가 | 04-3 |
