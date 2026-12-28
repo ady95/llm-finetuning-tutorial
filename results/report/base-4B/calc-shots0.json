@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "input": "calc",
+  "shots": 0,
+  "n": 60,
+  "seconds": 9.6,
+  "format": 0.0,
+  "numbers": 91.7,
+  "both": 0.0,
+  "why": {
+    "항목별 표": 5
+  }
+}

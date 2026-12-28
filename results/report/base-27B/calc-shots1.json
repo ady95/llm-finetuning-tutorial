@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "input": "calc",
+  "shots": 1,
+  "n": 60,
+  "seconds": 82.1,
+  "format": 100.0,
+  "numbers": 100.0,
+  "both": 100.0,
+  "why": {}
+}

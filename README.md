@@ -53,6 +53,8 @@ uv sync --frozen
 | `training/train_grpo.py` | 형식·규칙·정답 보상으로 GRPO 학습 | 08-4, 08-5 |
 | `scripts/build_self_training.py` | 규칙을 통과한 답을 골라 자기 학습 데이터 만들기 | 08-4 |
 | `scripts/label_with_teacher.py`, `datasets/support/distill` | 27B 교사의 답으로 학습 데이터 만들기 | 09-1 |
+| `scripts/generate_expense_data.py`, `evaluation/eval_expense.py` | 가상 회사의 경비 전표 데이터 생성과 평가 | 09-2 |
+| `scripts/generate_report_data.py`, `evaluation/eval_report.py` | 경비 보고서 데이터 생성, 형식과 숫자를 나눈 채점 | 09-2 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `scripts/check_new_model.py` | 새 모델의 종료 토큰, 크기, LoRA가 붙는 층을 가중치 없이 점검 | 부록 F |

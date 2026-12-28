@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "condition": "fewshot",
+  "n": 234,
+  "seconds": 54.5,
+  "schema": 100.0,
+  "exact": 93.2,
+  "rule": 97.9,
+  "field:account": 99.6,
+  "field:amount": 98.7,
+  "field:evidence": 100.0,
+  "field:attendees": 99.6,
+  "field:vat_deductible": 100.0,
+  "field:decision": 94.0
+}

@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "input": "calc",
+  "shots": 1,
+  "n": 60,
+  "seconds": 9.6,
+  "format": 85.0,
+  "numbers": 100.0,
+  "both": 85.0,
+  "why": {}
+}

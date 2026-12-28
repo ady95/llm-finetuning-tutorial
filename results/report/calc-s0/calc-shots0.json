@@ -1,0 +1,11 @@
+{
+  "model": "outputs/biz/rep-calc-s0/merged",
+  "input": "calc",
+  "shots": 0,
+  "n": 60,
+  "seconds": 9.3,
+  "format": 100.0,
+  "numbers": 100.0,
+  "both": 100.0,
+  "why": {}
+}

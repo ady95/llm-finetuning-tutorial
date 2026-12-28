@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "condition": "minimal",
+  "n": 234,
+  "seconds": 9.5,
+  "schema": 0.0,
+  "exact": 0.0,
+  "rule": 0.0,
+  "field:account": 0.0,
+  "field:amount": 0.0,
+  "field:evidence": 0.0,
+  "field:attendees": 0.0,
+  "field:vat_deductible": 0.0,
+  "field:decision": 0.0
+}

@@ -1,0 +1,15 @@
+{
+  "model": "outputs/biz/exp-n200-s2/merged",
+  "condition": "minimal",
+  "n": 234,
+  "seconds": 5.8,
+  "schema": 99.6,
+  "exact": 83.8,
+  "rule": 97.4,
+  "field:account": 99.6,
+  "field:amount": 98.3,
+  "field:evidence": 99.6,
+  "field:attendees": 98.7,
+  "field:vat_deductible": 99.6,
+  "field:decision": 85.0
+}
