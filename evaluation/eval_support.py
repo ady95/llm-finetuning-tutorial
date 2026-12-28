@@ -148,6 +148,8 @@ def main():
     ap.add_argument("--audio-model", action="store_true", help="음성 입력까지 받는 모델일 때 켠다 (Gemma 4 E4B 등)")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--sampling", help="temperature,top_p,top_k,presence_penalty. 비우면 항상 확률이 가장 높은 토큰을 고른다")
+    ap.add_argument("--gpus", type=int, default=1, help="모델을 GPU 몇 장에 나눠 올릴지")
+    ap.add_argument("--quantization", help="불러오면서 줄이는 방법. 예: fp8 (10-3)")
     ap.add_argument("--think-tokens", type=int, default=4096, help="thinking 조건의 최대 출력 토큰 수")
     ap.add_argument("--out", type=Path, default=ROOT / "results/baseline")
     a = ap.parse_args()
@@ -166,7 +168,7 @@ def main():
     shots = fewshots(a.shots)
     # 이미지·영상·음성 입력은 쓰지 않으므로 그만큼의 메모리를 잡지 않게 한다
     mm = {"image": 0, "video": 0} | ({"audio": 0} if a.audio_model else {})
-    llm = LLM(a.model, max_model_len=max(8192, a.think_tokens + 2048), gpu_memory_utilization=0.85, seed=0, max_num_seqs=a.max_num_seqs, limit_mm_per_prompt=mm)
+    llm = LLM(a.model, tensor_parallel_size=a.gpus, quantization=a.quantization, max_model_len=max(8192, a.think_tokens + 2048), gpu_memory_utilization=0.85, seed=0, max_num_seqs=a.max_num_seqs, limit_mm_per_prompt=mm)
     a.out.mkdir(parents=True, exist_ok=True)
     for c in a.conditions.split(","):
         prompt, _, mode = ("fewshot_schema" if c == "constrained" else c).partition("_")

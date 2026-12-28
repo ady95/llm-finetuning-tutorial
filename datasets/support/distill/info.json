@@ -1,0 +1,15 @@
+{
+  "teacher": "Qwen/Qwen3.8-27B-FP8",
+  "asked": 1000,
+  "seconds": 156.9,
+  "rows": {
+    "raw": 1000,
+    "rule": 1000,
+    "agree": 731
+  },
+  "really_right": {
+    "raw": 0.909,
+    "rule": 0.922,
+    "agree": 0.964
+  }
+}
