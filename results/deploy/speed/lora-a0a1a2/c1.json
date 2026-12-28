@@ -1,0 +1,28 @@
+{
+  "concurrency": 1,
+  "requests": 193,
+  "seconds": 129.2,
+  "requests_per_second": 1.49,
+  "tokens_per_second": 62.4,
+  "latency_p50": 0.695,
+  "latency_p95": 0.739,
+  "json_strict": 1.0,
+  "schema": 0.984,
+  "exact": 0.922,
+  "field:intent": 0.948,
+  "field:payment_status": 1.0,
+  "field:delivery_status": 0.984,
+  "field:order_id": 0.995,
+  "field:required_action": 0.959,
+  "field:human_review": 0.995,
+  "invented_id": "1/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "100/109",
+    "partial_order_id": "18/19",
+    "revision": "29/31",
+    "two_intents": "31/34"
+  },
+  "watts": 276,
+  "wh_per_1000": 51.29
+}

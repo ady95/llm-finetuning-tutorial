@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "condition": "fewshot",
+  "thinking": false,
+  "gpus": 2,
+  "requests": 400,
+  "seconds": 56.1,
+  "requests_per_second": 7.13,
+  "input_tokens": 933.9,
+  "output_tokens": 42.5,
+  "watts": 619,
+  "wh_per_1000": 24.14,
+  "gpu_seconds_per_1000": 280.6
+}

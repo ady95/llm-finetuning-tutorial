@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "condition": "fewshot",
+  "thinking": false,
+  "gpus": 1,
+  "requests": 1000,
+  "seconds": 62.4,
+  "requests_per_second": 16.03,
+  "input_tokens": 913.0,
+  "output_tokens": 42.1,
+  "watts": 310,
+  "wh_per_1000": 5.37,
+  "gpu_seconds_per_1000": 62.4
+}

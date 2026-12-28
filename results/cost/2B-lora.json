@@ -1,0 +1,14 @@
+{
+  "model": "outputs/distill/merged-gpu1",
+  "condition": "minimal",
+  "thinking": false,
+  "gpus": 1,
+  "requests": 1000,
+  "seconds": 14.7,
+  "requests_per_second": 68.2,
+  "input_tokens": 136.0,
+  "output_tokens": 41.9,
+  "watts": 326,
+  "wh_per_1000": 1.33,
+  "gpu_seconds_per_1000": 14.7
+}
