@@ -61,6 +61,8 @@ uv sync --frozen
 | `scripts/generate_agent_data.py`, `datasets/agent` | 여러 단계를 거치는 도구 호출 데이터 생성 | 09-4 |
 | `evaluation/eval_agent.py`, `results/agent` | 에이전트를 끝까지 실행해 성공률과 승인 없는 환불 세기 | 09-4 |
 | `training/train_27b.py`, `results/27b` | 27B를 GPU 두 장에 나눠 싣고 QLoRA로 학습 | 09-5 |
+| `scripts/generate_receipt_data.py`, `datasets/receipt` | 가상 영수증 이미지와 정답 만들기. 이미지는 143MB라서 표본 두 장만 넣었고 직접 만들어야 한다. `pillow`와 한글 글꼴(Noto CJK, 은글꼴, 백묵)이 필요하다 | 부록 E |
+| `training/train_vision.py`, `evaluation/eval_receipt.py`, `results/receipt` | 이미지와 글을 함께 학습하고 항목별로 채점 | 부록 E |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `scripts/check_new_model.py` | 새 모델의 종료 토큰, 크기, LoRA가 붙는 층을 가중치 없이 점검 | 부록 F |

@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "condition": "constrained",
+  "n": 150,
+  "format": 100.0,
+  "exact": 54.7,
+  "store": 74.7,
+  "date": 87.3,
+  "total": 99.3,
+  "discount": 100.0,
+  "payment": 97.3,
+  "kinds": 84.0
+}

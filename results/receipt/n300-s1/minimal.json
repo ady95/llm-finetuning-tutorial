@@ -1,0 +1,13 @@
+{
+  "model": "outputs/receipt/n300-s1/merged",
+  "condition": "minimal",
+  "n": 150,
+  "format": 95.3,
+  "exact": 70.0,
+  "store": 74.0,
+  "date": 95.3,
+  "total": 95.3,
+  "discount": 95.3,
+  "payment": 95.3,
+  "kinds": 90.0
+}

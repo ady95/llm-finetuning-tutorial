@@ -10,3 +10,6 @@ logs/
 *.gguf
 mlruns/
 wandb/
+datasets/receipt/images/*
+!datasets/receipt/images/train-0000.png
+!datasets/receipt/images/test-0002.png
