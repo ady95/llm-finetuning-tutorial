@@ -1,0 +1,23 @@
+{
+  "model": "outputs/pref/unk-balsft-s1/merged",
+  "kmmlu": 43.8,
+  "kmmlu_n": 480,
+  "kmmlu_no_letter": 11,
+  "kmmlu_by_subject": {
+    "Korean-History": 27.5,
+    "Law": 12.5,
+    "Economics": 75.0,
+    "Biology": 20.0,
+    "Chemistry": 42.5,
+    "Computer-Science": 82.5,
+    "Education": 47.5,
+    "Health": 55.0,
+    "Marketing": 52.5,
+    "Psychology": 22.5,
+    "Patent": 40.0,
+    "Food-Processing": 47.5
+  },
+  "chat_leak": 7,
+  "chat_mean_chars": 137,
+  "chat_short": 14
+}

@@ -1,0 +1,23 @@
+{
+  "model": "outputs/pref/unk-baldpo-s1/merged",
+  "kmmlu": 35.4,
+  "kmmlu_n": 480,
+  "kmmlu_no_letter": 123,
+  "kmmlu_by_subject": {
+    "Korean-History": 20.0,
+    "Law": 10.0,
+    "Economics": 60.0,
+    "Biology": 7.5,
+    "Chemistry": 22.5,
+    "Computer-Science": 77.5,
+    "Education": 42.5,
+    "Health": 52.5,
+    "Marketing": 50.0,
+    "Psychology": 17.5,
+    "Patent": 32.5,
+    "Food-Processing": 32.5
+  },
+  "chat_leak": 0,
+  "chat_mean_chars": 530,
+  "chat_short": 2
+}

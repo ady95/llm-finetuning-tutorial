@@ -1,0 +1,2402 @@
+[
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "㉠은 '양계'이고 ㉡은 '역"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D. (라)"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: A"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "정답: B"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: A"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: A"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "A",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D. mycoplasma"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D. 갈퀴덩굴"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Biology",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "정답: A"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "C4H8의 이성질체 개수는 6개입니다.\n\n"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "에틸알콜의 융해열은 4.81 kJ"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "A"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Chemistry",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "DLE"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "정답: D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "거래적 리더십의 핵심은 구성원의 목표 달성을 위한 보상의 약속"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "정답: D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: A"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "정답: A"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: A"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "정답: B"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "정답: B"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "정답: A"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "정답: A"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Food-Processing",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "A",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "혼성주의의 조주 (조류) 분류 방법 중 틀린 것은"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "정답: A"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "A",
+"output": "정답: D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+}
+]
