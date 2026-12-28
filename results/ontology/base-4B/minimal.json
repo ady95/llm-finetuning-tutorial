@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "condition": "minimal",
+  "n": 96,
+  "schema": 0.0,
+  "valid": 0.0,
+  "exact": 0.0,
+  "fenced": 0,
+  "valid_but_wrong": 0,
+  "f1": 0.0,
+  "f1_by_kind": {
+    "object": 0.0,
+    "property": 0.0,
+    "relation": 0.0,
+    "action": 0.0,
+    "constraint": 0.0
+  }
+}

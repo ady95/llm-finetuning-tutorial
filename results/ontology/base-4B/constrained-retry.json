@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "condition": "constrained-retry",
+  "n": 96,
+  "schema": 100.0,
+  "valid": 74.0,
+  "exact": 11.5,
+  "fenced": 0,
+  "valid_but_wrong": 63,
+  "f1": 87.1,
+  "f1_by_kind": {
+    "object": 84.5,
+    "property": 92.6,
+    "relation": 69.8,
+    "action": 82.2,
+    "constraint": 91.8
+  }
+}

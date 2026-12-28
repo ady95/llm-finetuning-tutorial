@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "condition": "spec",
+  "n": 96,
+  "schema": 100.0,
+  "valid": 93.8,
+  "exact": 71.9,
+  "fenced": 96,
+  "valid_but_wrong": 21,
+  "f1": 96.0,
+  "f1_by_kind": {
+    "object": 98.4,
+    "property": 98.4,
+    "relation": 88.5,
+    "action": 86.8,
+    "constraint": 99.5
+  }
+}

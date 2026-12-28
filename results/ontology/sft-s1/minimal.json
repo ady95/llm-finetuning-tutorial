@@ -1,0 +1,18 @@
+{
+  "model": "outputs/onto/sft-s1/merged",
+  "condition": "minimal",
+  "n": 96,
+  "schema": 100.0,
+  "valid": 97.9,
+  "exact": 89.6,
+  "fenced": 0,
+  "valid_but_wrong": 8,
+  "f1": 98.9,
+  "f1_by_kind": {
+    "object": 99.5,
+    "property": 99.0,
+    "relation": 95.6,
+    "action": 99.7,
+    "constraint": 98.9
+  }
+}
