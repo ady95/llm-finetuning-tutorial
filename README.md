@@ -19,6 +19,7 @@ uv sync --frozen
 | `scripts/measure_arithmetic.py` | 자릿수별 계산 정확도 측정 | 01-4 |
 | `scripts/check_gpu.py` | GPU 확인 | 02-2 |
 | `scripts/measure_memory.py` | 학습 메모리와 속도 측정 | 02-1 |
+| `scripts/measure_cache.py` | KV 캐시의 계산값과 실제 크기 비교 (CPU에서도 실행) | 부록 A |
 | `training/train_unsloth.py` | Unsloth로 같은 학습 실행 (별도 환경 필요) | 02-4 |
 | `training/train_multi.py` | GPU 두 장 사용 방법 비교 (DDP, FSDP, 층 나누기) | 02-5 |
 | `scripts/compare_tokenizers.py` | 모델별 토크나이저 비교 | 03-2 |
