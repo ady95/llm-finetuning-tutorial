@@ -1,0 +1,24 @@
+{
+  "model": "outputs/pref/kto-fb-s0/merged",
+  "condition": "minimal",
+  "n": 193,
+  "seconds": 7.1,
+  "json_strict": 1.0,
+  "schema": 0.927,
+  "exact": 0.87,
+  "field:intent": 0.938,
+  "field:payment_status": 0.984,
+  "field:delivery_status": 0.974,
+  "field:order_id": 0.995,
+  "field:required_action": 0.912,
+  "field:human_review": 0.995,
+  "invented_id": "1/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "96/109",
+    "partial_order_id": "16/19",
+    "revision": "30/31",
+    "two_intents": "26/34"
+  },
+  "mean_output_tokens": 42.0
+}
