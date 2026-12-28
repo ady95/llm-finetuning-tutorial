@@ -1,0 +1,40 @@
+{
+  "model": "unsloth/Qwen3.8-27B-unsloth-bnb-4bit",
+  "gpus": 2,
+  "batch": 2,
+  "accum": 4,
+  "checkpointing": false,
+  "longest_tokens": 236,
+  "steps": 189,
+  "load_seconds": 11.6,
+  "weights_gb": [
+    11.82,
+    9.0
+  ],
+  "train_seconds": 1086.5,
+  "peak_gb": [
+    20.1,
+    20.6
+  ],
+  "last_loss": [
+    4.3144216760993004e-05
+  ],
+  "eval_seconds": 218.3,
+  "json_strict": 1.0,
+  "schema": 1.0,
+  "exact": 0.969,
+  "field:intent": 0.995,
+  "field:payment_status": 0.974,
+  "field:delivery_status": 1.0,
+  "field:order_id": 1.0,
+  "field:required_action": 1.0,
+  "field:human_review": 1.0,
+  "invented_id": "0/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "108/109",
+    "partial_order_id": "19/19",
+    "revision": "28/31",
+    "two_intents": "32/34"
+  }
+}
