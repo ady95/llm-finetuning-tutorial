@@ -1,0 +1,24 @@
+{
+  "model": "outputs/pref/sft-s1/merged",
+  "samples": 8,
+  "model_action": {
+    "n": 193,
+    "exact_all": 0.596,
+    "auto": 40,
+    "auto_right": 32,
+    "human": 153,
+    "human_would_be_wrong": 70,
+    "auto_share": 0.207,
+    "auto_exact": 0.8
+  },
+  "rule_action": {
+    "n": 193,
+    "exact_all": 0.731,
+    "auto": 55,
+    "auto_right": 46,
+    "human": 138,
+    "human_would_be_wrong": 43,
+    "auto_share": 0.285,
+    "auto_exact": 0.836
+  }
+}

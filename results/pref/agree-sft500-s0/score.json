@@ -1,0 +1,24 @@
+{
+  "model": "outputs/pref/w20-base",
+  "samples": 8,
+  "model_action": {
+    "n": 193,
+    "exact_all": 0.943,
+    "auto": 173,
+    "auto_right": 170,
+    "human": 20,
+    "human_would_be_wrong": 8,
+    "auto_share": 0.896,
+    "auto_exact": 0.983
+  },
+  "rule_action": {
+    "n": 193,
+    "exact_all": 0.943,
+    "auto": 174,
+    "auto_right": 171,
+    "human": 19,
+    "human_would_be_wrong": 8,
+    "auto_share": 0.902,
+    "auto_exact": 0.983
+  }
+}
