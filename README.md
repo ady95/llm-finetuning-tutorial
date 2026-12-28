@@ -1,6 +1,14 @@
 # llm-finetuning-tutorial
 
+<a href="https://wikidocs.net/book/22776"><img src="assets/book-cover.png" alt="LLM 파인튜닝 따라하기 책표지" width="280"></a>
+
 위키독스 책 [《LLM 파인튜닝 따라하기》](https://wikidocs.net/book/22776)의 예제코드입니다. 가상 쇼핑몰의 고객 문의를 여섯 필드의 JSON으로 바꾸는 과제로 데이터 생성, 학습, 평가를 실행합니다.
+
+**책 구매**
+
+- YES24: 준비중
+- 교보문고: 준비중
+- 위키독스: [https://wikidocs.net/book/22776](https://wikidocs.net/book/22776)
 
 ## 환경
 
@@ -182,7 +190,7 @@ Qwen3.5-4B, 평가 데이터 193건에서 여섯 필드를 모두 맞힌 비율�
 
 ## 라이선스
 
-- **코드**는 [MIT 라이선스](LICENSE)입니다.
+- **코드**는 [MIT 라이선스](LICENSE)입니다. 책표지 이미지(`assets/book-cover.png`)는 여기에 들어가지 않습니다.
 - **`datasets`의 글**은 대부분 OpenAI 모델이 썼습니다. 다른 모델의 학습이나 서비스에 쓰기 전에 [OpenAI 이용 약관](https://openai.com/policies/)을 직접 확인하세요.
 - **`results`의 답**은 실험에 쓴 공개 모델들이 만든 것입니다. 사실과 다른 내용이 섞여 있습니다.
 - **모델과 외부 데이터**는 들어 있지 않습니다. 실행할 때 내려받으며 각각의 라이선스를 따릅니다. KMMLU는 문제를 담지 않고 모델이 고른 답과 정답 기호만 남겼습니다.
