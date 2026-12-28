@@ -51,6 +51,7 @@ uv sync --frozen
 | `training/rewards.py`, `tests/test_rewards.py` | 보상함수와 학습 전 시험 (GPU 없이 실행) | 08-3 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
+| `scripts/check_new_model.py` | 새 모델의 종료 토큰, 크기, LoRA가 붙는 층을 가중치 없이 점검 | 부록 F |
 | `evaluation/compare_runs.py` | 두 평가 결과를 비교해 새 모델의 합격 여부 판정 (GPU 없이 실행) | 10-1 |
 | `evaluation/eval_adapter.py` | 어댑터를 합치지 않고 평가 | 04-3 |
 | `evaluation/eval_template.py` | 학습 때와 다른 프롬프트 형식으로 평가 | 03-4 |
