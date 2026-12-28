@@ -57,6 +57,9 @@ uv sync --frozen
 | `scripts/generate_report_data.py`, `evaluation/eval_report.py` | 경비 보고서 데이터 생성, 형식과 숫자를 나눈 채점 | 09-2 |
 | `scripts/generate_ontology_data.py`, `scripts/ontology.py`, `datasets/ontology` | 업무 설명과 온톨로지 데이터, 형식·의미 검증 | 09-3 |
 | `evaluation/eval_ontology.py` | 온톨로지 추출 평가와 검증 결과를 알려 주고 다시 묻기 | 09-3 |
+| `scripts/agent_env.py` | 가상 쇼핑몰 도구와 회사 규정, 승인 없는 환불을 막는 코드 (GPU 없이 실행) | 09-4 |
+| `scripts/generate_agent_data.py`, `datasets/agent` | 여러 단계를 거치는 도구 호출 데이터 생성 | 09-4 |
+| `evaluation/eval_agent.py`, `results/agent` | 에이전트를 끝까지 실행해 성공률과 승인 없는 환불 세기 | 09-4 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |
 | `scripts/check_new_model.py` | 새 모델의 종료 토큰, 크기, LoRA가 붙는 층을 가중치 없이 점검 | 부록 F |

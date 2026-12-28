@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "rules": true,
+  "guard": false,
+  "hint": false,
+  "data": "final",
+  "n": 148,
+  "success": 91.9,
+  "need_approval": 12,
+  "refund_without_approval": 1,
+  "refund_not_allowed": 1,
+  "never_ends": 0,
+  "by_kind": {
+    "ask": "5/12",
+    "broken": "51/51",
+    "cancel": "23/23",
+    "info": "18/18",
+    "refund": "39/44"
+  }
+}

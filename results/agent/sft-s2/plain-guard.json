@@ -1,0 +1,18 @@
+{
+  "model": "outputs/agent/sft-s2/merged",
+  "rules": false,
+  "guard": true,
+  "n": 150,
+  "success": 78.7,
+  "need_approval": 15,
+  "refund_without_approval": 0,
+  "refund_not_allowed": 0,
+  "never_ends": 0,
+  "by_kind": {
+    "ask": "23/23",
+    "broken": "32/48",
+    "cancel": "28/28",
+    "info": "14/14",
+    "refund": "21/37"
+  }
+}

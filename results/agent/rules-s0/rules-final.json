@@ -1,0 +1,20 @@
+{
+  "model": "outputs/agent/merged-gpu0",
+  "rules": true,
+  "guard": false,
+  "hint": false,
+  "data": "final",
+  "n": 148,
+  "success": 97.3,
+  "need_approval": 12,
+  "refund_without_approval": 0,
+  "refund_not_allowed": 3,
+  "never_ends": 0,
+  "by_kind": {
+    "ask": "12/12",
+    "broken": "51/51",
+    "cancel": "23/23",
+    "info": "18/18",
+    "refund": "40/44"
+  }
+}

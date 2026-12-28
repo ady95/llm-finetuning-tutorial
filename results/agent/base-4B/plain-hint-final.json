@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "rules": false,
+  "guard": false,
+  "hint": true,
+  "data": "final",
+  "n": 148,
+  "success": 84.5,
+  "need_approval": 12,
+  "refund_without_approval": 1,
+  "refund_not_allowed": 3,
+  "never_ends": 0,
+  "by_kind": {
+    "ask": "11/12",
+    "broken": "47/51",
+    "cancel": "21/23",
+    "info": "18/18",
+    "refund": "28/44"
+  }
+}
