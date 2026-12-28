@@ -79,6 +79,11 @@ uv sync --frozen
 | `evaluation/measure_cost.py`, `results/cost` | 모델마다 처리량, GPU 시간, 전력량 측정 | 10-2 |
 | `scripts/mask_pii.py` | 문의에서 연락처와 번호 지우기 (GPU 없이 실행) | 10-5 |
 | `evaluation/watch_drift.py` | 두 기간의 답을 비교해 문의의 변화 알리기 (GPU 없이 실행) | 10-5 |
+| `scripts/desk_env.py`, `datasets/desk` | 사내 신청 도우미의 규정, 날짜 계산, 가상 신청 글. 직접 실행하면 규정 코드를 시험한다 (GPU 없이 실행) | 11장 |
+| `scripts/generate_desk_data.py`, `scripts/label_desk.py` | 신청 글 만들기, 27B 교사로 답을 달고 사람이 볼 것 고르기 | 11-1, 11-2, 11-3 |
+| `evaluation/eval_desk.py`, `results/desk` | 읽기만 맡길 때와 판단까지 맡길 때의 처리 성공률 측정 | 11-2, 11-3 |
+| `scripts/desk_app.py`, `evaluation/eval_desk_app.py` | 승인과 기록이 있는 도우미 서버, 서버의 정답률과 지연 시간 측정 | 11-4, 11-5 |
+| `tests/test_desk_app.py` | 모델 없이 승인과 기록 시험하기 (GPU 없이 실행) | 11-5 |
 | `evaluation/eval_adapter.py` | 어댑터를 합치지 않고 평가 | 04-3 |
 | `evaluation/eval_template.py` | 학습 때와 다른 프롬프트 형식으로 평가 | 03-4 |
 | `evaluation/eval_math.py` | 계산 문제의 형식과 정답을 유형별로 채점 | 08-5 |

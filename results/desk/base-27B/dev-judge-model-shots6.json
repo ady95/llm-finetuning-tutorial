@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "split": "dev",
+  "mode": "judge",
+  "decision_by": "model",
+  "shots": 6,
+  "constrained": false,
+  "n": 179,
+  "seconds": 64.9,
+  "success": 86.6,
+  "wrong_approve": 5,
+  "missed_handoff": 0,
+  "error": 0,
+  "wrong": {
+    "start": 11,
+    "decision": 17,
+    "reason": 5,
+    "days": 3
+  }
+}

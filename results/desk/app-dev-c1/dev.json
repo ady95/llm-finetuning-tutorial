@@ -1,0 +1,16 @@
+{
+  "split": "dev",
+  "n": 179,
+  "concurrency": 1,
+  "seconds": 88.3,
+  "latency_p50": 0.446,
+  "latency_p95": 0.994,
+  "success": 96.6,
+  "decision": 98.3,
+  "wrong_approve": 0,
+  "missed_handoff": 0,
+  "error": 0,
+  "to_person": 50,
+  "questions": 0,
+  "answered_right": 0
+}

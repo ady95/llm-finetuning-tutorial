@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "split": "dev",
+  "mode": "judge",
+  "decision_by": "model",
+  "shots": 6,
+  "constrained": false,
+  "n": 179,
+  "seconds": 6.8,
+  "success": 58.7,
+  "wrong_approve": 16,
+  "missed_handoff": 0,
+  "error": 0,
+  "wrong": {
+    "reason": 11,
+    "start": 58,
+    "decision": 47,
+    "days": 4
+  }
+}

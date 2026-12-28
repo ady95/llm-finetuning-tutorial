@@ -1,0 +1,21 @@
+{
+  "model": "outputs/desk/judge-gold-s1/merged",
+  "split": "dev",
+  "mode": "judge",
+  "decision_by": "model",
+  "shots": -1,
+  "constrained": false,
+  "n": 179,
+  "seconds": 5.1,
+  "success": 77.1,
+  "wrong_approve": 5,
+  "missed_handoff": 1,
+  "error": 19,
+  "wrong": {
+    "reason": 27,
+    "decision": 29,
+    "kind": 20,
+    "days": 17,
+    "start": 24
+  }
+}

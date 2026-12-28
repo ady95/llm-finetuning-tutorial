@@ -1,0 +1,19 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "split": "dev",
+  "mode": "read",
+  "decision_by": "code",
+  "shots": 6,
+  "constrained": false,
+  "n": 179,
+  "seconds": 4.8,
+  "success": 87.7,
+  "wrong_approve": 0,
+  "missed_handoff": 0,
+  "error": 0,
+  "wrong": {
+    "reason": 13,
+    "decision": 5,
+    "start": 10
+  }
+}

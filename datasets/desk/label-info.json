@@ -1,0 +1,8 @@
+{
+  "teacher": "Qwen/Qwen3.8-27B-FP8",
+  "n": 992,
+  "teacher_right": 980,
+  "to_review": 57,
+  "wrong_caught": 8,
+  "wrong_left": 4
+}

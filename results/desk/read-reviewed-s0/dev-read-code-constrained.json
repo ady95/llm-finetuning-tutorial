@@ -1,0 +1,18 @@
+{
+  "model": "outputs/desk/merged-gpu0",
+  "split": "dev",
+  "mode": "read",
+  "decision_by": "code",
+  "shots": -1,
+  "constrained": true,
+  "n": 179,
+  "seconds": 4.9,
+  "success": 96.6,
+  "wrong_approve": 0,
+  "missed_handoff": 0,
+  "error": 0,
+  "wrong": {
+    "reason": 6,
+    "decision": 3
+  }
+}

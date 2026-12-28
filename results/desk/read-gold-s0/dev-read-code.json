@@ -1,0 +1,21 @@
+{
+  "model": "outputs/desk/read-gold-s0/merged",
+  "split": "dev",
+  "mode": "read",
+  "decision_by": "code",
+  "shots": -1,
+  "constrained": false,
+  "n": 179,
+  "seconds": 3.9,
+  "success": 87.2,
+  "wrong_approve": 0,
+  "missed_handoff": 0,
+  "error": 17,
+  "wrong": {
+    "reason": 20,
+    "decision": 20,
+    "kind": 17,
+    "days": 17,
+    "start": 14
+  }
+}

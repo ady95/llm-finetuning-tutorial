@@ -1,0 +1,21 @@
+{
+  "model": "outputs/desk/read-reviewed-s0/merged",
+  "split": "dev",
+  "mode": "read",
+  "decision_by": "code",
+  "shots": -1,
+  "constrained": false,
+  "n": 179,
+  "seconds": 3.9,
+  "success": 93.3,
+  "wrong_approve": 0,
+  "missed_handoff": 0,
+  "error": 12,
+  "wrong": {
+    "kind": 12,
+    "reason": 12,
+    "days": 7,
+    "start": 9,
+    "decision": 12
+  }
+}

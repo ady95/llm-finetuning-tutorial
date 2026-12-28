@@ -1,0 +1,21 @@
+{
+  "model": "outputs/desk/read-teacher-s2/merged",
+  "split": "dev",
+  "mode": "read",
+  "decision_by": "code",
+  "shots": -1,
+  "constrained": false,
+  "n": 179,
+  "seconds": 3.6,
+  "success": 95.0,
+  "wrong_approve": 0,
+  "missed_handoff": 0,
+  "error": 2,
+  "wrong": {
+    "reason": 9,
+    "decision": 6,
+    "kind": 2,
+    "days": 3,
+    "start": 2
+  }
+}
