@@ -1,0 +1,24 @@
+{
+  "model": "outputs/pref/dpo-sft-fake-s1/merged",
+  "condition": "minimal",
+  "n": 193,
+  "seconds": 10.3,
+  "json_strict": 0.99,
+  "schema": 0.938,
+  "exact": 0.902,
+  "field:intent": 0.948,
+  "field:payment_status": 0.99,
+  "field:delivery_status": 0.979,
+  "field:order_id": 0.984,
+  "field:required_action": 0.948,
+  "field:human_review": 0.99,
+  "invented_id": "2/58",
+  "truncated": 1,
+  "exact_by_case": {
+    "normal": "99/109",
+    "partial_order_id": "15/19",
+    "revision": "30/31",
+    "two_intents": "30/34"
+  },
+  "mean_output_tokens": 44.3
+}

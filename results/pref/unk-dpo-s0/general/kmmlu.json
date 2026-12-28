@@ -1,0 +1,2402 @@
+[
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "B"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Korean-History",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Korean-History",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "A"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "정답: B"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Law",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Law",
+"answer": "A",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "정답: D"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "소모품의 결산 시 미사용액의 전담 계정은 '"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "정답: A"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Economics",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Economics",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "정답: A"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "A",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D. 갈퀴덩굴"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "정답: B"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Biology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Biology",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Biology",
+"answer": "D",
+"output": "A"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "C4H8의 모든 이성질체의 개수는 6개입니다."
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "에틸알콜의 8.72g의 몰 수를 구"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "A"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Chemistry",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Chemistry",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Chemistry",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "DLE"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Computer-Science",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Computer-Science",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Computer-Science",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Education",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Education",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Education",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "A병동 간호사의 능력은 낮고 의지는 높습니다. 허쉬"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "A"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "정답: B"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Health",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "A"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Marketing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "정답: A"
+},
+{
+"subject": "Psychology",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Psychology",
+"answer": "A",
+"output": "B"
+},
+{
+"subject": "Psychology",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "정답: D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "A"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "정답: A"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "A"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "A"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "D",
+"output": "A"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Patent",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "A"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "정답: B"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "A",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "B",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "A",
+"output": "D"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "C",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "B"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "C"
+},
+{
+"subject": "Food-Processing",
+"answer": "D",
+"output": "D"
+}
+]

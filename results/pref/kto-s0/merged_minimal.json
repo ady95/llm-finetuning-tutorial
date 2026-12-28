@@ -1,0 +1,24 @@
+{
+  "model": "outputs/pref/kto-s0/merged",
+  "condition": "minimal",
+  "n": 193,
+  "seconds": 6.8,
+  "json_strict": 0.995,
+  "schema": 0.927,
+  "exact": 0.886,
+  "field:intent": 0.953,
+  "field:payment_status": 0.984,
+  "field:delivery_status": 0.959,
+  "field:order_id": 0.984,
+  "field:required_action": 0.953,
+  "field:human_review": 0.99,
+  "invented_id": "2/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "99/109",
+    "partial_order_id": "14/19",
+    "revision": "29/31",
+    "two_intents": "29/34"
+  },
+  "mean_output_tokens": 42.0
+}

@@ -1,0 +1,23 @@
+{
+  "model": "outputs/pref/g-dposft-s0/merged",
+  "context": "rag",
+  "version": 1,
+  "shots": false,
+  "prompt_tokens": 265,
+  "score": {
+    "all": 95.9,
+    "apply": 93.8,
+    "compare": 94.0,
+    "new": 96.2,
+    "retrieved": 93.4,
+    "unknown": 100.0
+  },
+  "n": {
+    "all": 630,
+    "apply": 80,
+    "compare": 100,
+    "new": 400,
+    "retrieved": 580,
+    "unknown": 50
+  }
+}

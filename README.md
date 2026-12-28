@@ -43,6 +43,11 @@ uv sync --frozen
 | `evaluation/eval_general.py` | 파인튜닝 뒤에도 원래 능력이 남아 있는지 시험. KMMLU 문제는 실행할 때 내려받습니다 | 06-5 |
 | `scripts/build_general_replay.py` | 업무 데이터에 섞을 일반 대화 생성 | 06-5 |
 | `scripts/collect_preferences.py`, `scripts/check_pairs.py` | 모델의 실제 오류로 선호 데이터를 만들고 점검 | 07-2 |
+| `training/train_pref.py` | DPO, ORPO, KTO 학습. `--sft-weight`로 SFT 손실을 함께 쓴다 | 07-3, 07-4 |
+| `scripts/collect_policy_preferences.py` | 문서 읽기 모델과 규정을 외운 모델의 틀린 답 모으기 | 07-3, 07-5 |
+| `scripts/collect_feedback.py` | 좋아요, 싫어요만 있는 데이터 흉내 내기 | 07-4 |
+| `scripts/build_balanced_pairs.py` | 모른다고 답할 질문과 아는 질문을 반반 섞기 | 07-5 |
+| `evaluation/eval_agreement.py` | 여러 번 물어 답이 흔들리는 문의 찾기 | 07-5 |
 | `training/rewards.py`, `tests/test_rewards.py` | 보상함수와 학습 전 시험 (GPU 없이 실행) | 08-3 |
 | `scripts/run_data_size.sh` | 학습 데이터 양 비교 | 04-4 |
 | `evaluation/eval_support.py` | vLLM 평가 | 04-4, 05-6 |

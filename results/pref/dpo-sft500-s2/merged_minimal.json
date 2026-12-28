@@ -1,0 +1,24 @@
+{
+  "model": "outputs/pref/dpo-sft500-s2/merged",
+  "condition": "minimal",
+  "n": 193,
+  "seconds": 7.1,
+  "json_strict": 1.0,
+  "schema": 0.984,
+  "exact": 0.959,
+  "field:intent": 0.995,
+  "field:payment_status": 1.0,
+  "field:delivery_status": 0.99,
+  "field:order_id": 1.0,
+  "field:required_action": 0.99,
+  "field:human_review": 0.979,
+  "invented_id": "0/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "105/109",
+    "partial_order_id": "19/19",
+    "revision": "31/31",
+    "two_intents": "30/34"
+  },
+  "mean_output_tokens": 41.9
+}

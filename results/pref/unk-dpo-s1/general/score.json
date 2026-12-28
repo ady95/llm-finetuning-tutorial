@@ -1,0 +1,23 @@
+{
+  "model": "outputs/pref/unk-dpo-s1/merged",
+  "kmmlu": 22.3,
+  "kmmlu_n": 480,
+  "kmmlu_no_letter": 251,
+  "kmmlu_by_subject": {
+    "Korean-History": 17.5,
+    "Law": 0.0,
+    "Economics": 27.5,
+    "Biology": 7.5,
+    "Chemistry": 17.5,
+    "Computer-Science": 52.5,
+    "Education": 22.5,
+    "Health": 40.0,
+    "Marketing": 37.5,
+    "Psychology": 15.0,
+    "Patent": 15.0,
+    "Food-Processing": 15.0
+  },
+  "chat_leak": 0,
+  "chat_mean_chars": 539,
+  "chat_short": 1
+}

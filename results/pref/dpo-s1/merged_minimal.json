@@ -1,0 +1,24 @@
+{
+  "model": "outputs/pref/dpo-s1/merged",
+  "condition": "minimal",
+  "n": 193,
+  "seconds": 10.4,
+  "json_strict": 0.829,
+  "schema": 0.503,
+  "exact": 0.358,
+  "field:intent": 0.762,
+  "field:payment_status": 0.912,
+  "field:delivery_status": 0.876,
+  "field:order_id": 0.705,
+  "field:required_action": 0.503,
+  "field:human_review": 0.782,
+  "invented_id": "0/58",
+  "truncated": 0,
+  "exact_by_case": {
+    "normal": "41/109",
+    "partial_order_id": "13/19",
+    "revision": "11/31",
+    "two_intents": "4/34"
+  },
+  "mean_output_tokens": 61.3
+}

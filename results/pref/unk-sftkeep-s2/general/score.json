@@ -1,0 +1,23 @@
+{
+  "model": "outputs/pref/unk-sftkeep-s2/merged",
+  "kmmlu": 31.5,
+  "kmmlu_n": 480,
+  "kmmlu_no_letter": 135,
+  "kmmlu_by_subject": {
+    "Korean-History": 22.5,
+    "Law": 12.5,
+    "Economics": 52.5,
+    "Biology": 7.5,
+    "Chemistry": 32.5,
+    "Computer-Science": 57.5,
+    "Education": 42.5,
+    "Health": 22.5,
+    "Marketing": 50.0,
+    "Psychology": 17.5,
+    "Patent": 40.0,
+    "Food-Processing": 20.0
+  },
+  "chat_leak": 19,
+  "chat_mean_chars": 367,
+  "chat_short": 5
+}

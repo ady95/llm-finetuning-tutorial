@@ -1,0 +1,37 @@
+{
+  "model": "outputs/pref/g-dposft-s1/merged",
+  "context": "rag",
+  "version": 2,
+  "shots": false,
+  "prompt_tokens": 265,
+  "score": {
+    "all": 96.3,
+    "apply": 93.8,
+    "apply:changed": 92.5,
+    "apply:same": 95.0,
+    "compare": 97.0,
+    "compare:changed": 95.9,
+    "compare:same": 100.0,
+    "new": 96.2,
+    "new:answers_old": 0.0,
+    "new:changed": 95.0,
+    "new:same": 97.5,
+    "retrieved": 93.6,
+    "unknown": 100.0
+  },
+  "n": {
+    "all": 629,
+    "apply": 80,
+    "apply:changed": 40,
+    "apply:same": 40,
+    "compare": 99,
+    "compare:changed": 73,
+    "compare:same": 26,
+    "new": 400,
+    "new:answers_old": 200,
+    "new:changed": 200,
+    "new:same": 200,
+    "retrieved": 579,
+    "unknown": 50
+  }
+}
