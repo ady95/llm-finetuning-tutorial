@@ -43,8 +43,8 @@ def main():
     ap.add_argument("--max-missed", type=int, default=0, help="사람에게 넘겨야 할 문의를 놓쳐도 되는 개수")
     a = ap.parse_args()
     old, new = ([json.loads(x) for x in open(p, encoding="utf-8")] for p in (a.old, a.new))
-    if [r["id"] for r in old] != [r["id"] for r in new]:
-        sys.exit("두 파일의 문제가 다릅니다. 같은 평가 데이터로 다시 재세요.")
+    if [(r["id"], r["label"]) for r in old] != [(r["id"], r["label"]) for r in new]:
+        sys.exit("두 파일의 문제나 정답이 다릅니다. 같은 평가 데이터로 다시 재세요.")
     n = len(new)
     for name, rows in (("지금 모델", old), ("새 모델", new)):
         right = sum(r["exact"] for r in rows)
@@ -53,7 +53,8 @@ def main():
     fixed = sum(y["exact"] and not x["exact"] for x, y in zip(old, new))
     broke = sum(x["exact"] and not y["exact"] for x, y in zip(old, new))
     p = chance(fixed, broke)
-    print(f"새로 맞힘 {fixed}, 새로 틀림 {broke}, 우연히 이만큼 벌어질 확률 {p:.1%}")
+    shown = "0.1% 미만" if p < 0.001 else f"{p:.1%}"
+    print(f"새로 맞힘 {fixed}, 새로 틀림 {broke}, 실력이 같을 때 이만큼 벌어질 확률 {shown}")
     problems = []
     if broke > fixed and p < 0.05:
         problems.append("지금 모델보다 나빠졌습니다")
@@ -62,7 +63,7 @@ def main():
     if problems:
         print("불합격:", ", ".join(problems))
         sys.exit(1)
-    print("합격:", "좋아졌습니다" if p < 0.05 and fixed > broke else "차이가 있다고 말하기 어렵습니다. 나빠지지는 않았습니다")
+    print("합격:", "좋아졌습니다" if p < 0.05 and fixed > broke else "뚜렷한 차이를 찾지 못했습니다. 같다는 뜻은 아닙니다")
 
 
 if __name__ == "__main__":
