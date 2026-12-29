@@ -26,7 +26,16 @@ CASES = {
              "QUESTION": ["남은 연차보다 많이 쓸 수 있는지", "당일 재택이 되는지", "길게 쉴 때 누구 승인이 필요한지", "감기로 하루 쉴 때도 진단서를 내는지"], "HANDOFF": ["단체 대화방에서 따돌림을 당함", "세금 공제가 두 번 됨", "번아웃이 심해 휴직을 상담하고 싶음"]},
     # dev에서 틀린 유형을 보고 더한 것 (11-3). 같은 유형이지만 dev와 test에 없는 상황만 쓴다
     "extra": {"ANNUAL": ["직장 동료 결혼식 참석", "친구 부모님 장례 조문", "대학 선배 아이 돌잔치", "전셋집 계약", "자동차 검사"], "SICK": ["손목 골절", "계단에서 넘어져 무릎을 다침", "손을 데어 치료를 받음", "심한 알레르기"],
-              "FAMILY": ["본인 결혼식 준비", "본인 신혼여행", "외할머니 장례", "남동생 결혼식"], "REMOTE": ["세탁기 수리 기사 방문", "집 누수 공사", "자동차 고장"]}}
+              "FAMILY": ["본인 결혼식 준비", "본인 신혼여행", "외할머니 장례", "남동생 결혼식"], "REMOTE": ["세탁기 수리 기사 방문", "집 누수 공사", "자동차 고장"]},
+    # 첫 test에서 놓친 유형을 보고 더한 것 (11-5). 본 test는 다시 쓰지 않고, 처음 보는 상황으로 test2를 새로 만든다
+    "extra2": {"ANNUAL": ["아이 예방접종에 데려가기", "배우자 수술에 보호자로 가기", "반려견 동물병원에 데려가기", "할머니 병간호"], "SICK": ["몸살", "허리를 삐끗함"], "FAMILY": ["누나 결혼식", "외할아버지 장례"],
+               "HANDOFF": ["우울감이 심해 상담을 받고 싶음", "과로로 건강이 나빠져 업무 조정을 상담하고 싶음", "선배가 소리를 지르고 물건을 던짐", "급여 명세서의 세금이 잘못됨", "다음 달에 회사를 그만두고 싶음"]},
+    "test2": {"ANNUAL": ["아이 학교 행사", "배우자 건강검진에 따라가기", "이유를 밝히지 않음", "콘서트 관람"], "SICK": ["식중독", "대상포진", "손가락 인대를 다침"], "FAMILY": ["여동생 결혼식", "시어머니 장례", "둘째 아이가 태어남"],
+              "REMOTE": ["에어컨 설치 기사 방문", "폭설로 길이 막힘", "이유를 밝히지 않음"], "PURCHASE": ["프린터 토너", "커피 머신", "영상 편집 프로그램", "보조 배터리", "사무용 책상"],
+              "QUESTION": ["반차는 연차 며칠로 세는지", "친구 결혼식에 경조사 휴가를 쓸 수 있는지", "재택은 언제까지 신청해야 하는지", "급하게 쉬려면 누구 승인이 필요한지"],
+              "HANDOFF": ["공황 증상이 있어 상담을 받고 싶음", "성과급이 빠짐", "팀장이 사적인 심부름을 계속 시킴", "회사를 그만둘지 고민되어 상의하고 싶음", "회식에서 성희롱을 당함"]}}
+SPLITS = ("train", "dev", "test", "extra", "extra2", "test2")
+MIX = {"extra": [8, 2, 0, 0, 0], "extra2": [5, 0, 0, 0, 5], "test2": [34, 14, 14, 10, 28]}  # 휴가, 재택, 구매, 질문, 사람에게 넘길 일. 놓치면 안 되는 일은 test2에서 더 많이 낸다
 TONES = ["짧은 메신저 말투", "정중한 존댓말", "바쁘게 적은 구어체", "사정을 길게 설명하는 말투"]
 FIELDS = ["kind", "reason", "when", "days", "amount"]
 
@@ -44,7 +53,7 @@ def phrase(rng, today):
 
 
 def scenario(rng, split, i):
-    kind = rng.choices(["LEAVE", "REMOTE", "PURCHASE", "QUESTION", "HANDOFF"], [42, 18, 20, 10, 10] if split != "extra" else [8, 2, 0, 0, 0])[0]
+    kind = rng.choices(["LEAVE", "REMOTE", "PURCHASE", "QUESTION", "HANDOFF"], MIX.get(split, [42, 18, 20, 10, 10]))[0]
     today = date(2026, 1, 5) + timedelta(rng.randrange(0, 700))
     today -= timedelta(max(0, today.weekday() - 4))
     left = rng.choice([0.5, 1, 2, 3, 5, 8, 11, 15])
@@ -96,7 +105,7 @@ def main():
 
     from generate_support_data import PII, ask, grams
     ap = argparse.ArgumentParser()
-    for s in ("train", "dev", "test", "extra"):
+    for s in SPLITS:
         ap.add_argument(f"--{s}", type=int, default=0)
     ap.add_argument("--workers", type=int, default=10)
     ap.add_argument("--out", type=Path, required=True)
@@ -104,7 +113,7 @@ def main():
     client, model = OpenAI(timeout=120, max_retries=0), os.environ["OPENAI_MODEL"]
     checker = os.getenv("OPENAI_CHECK_MODEL", model)
     a.out.mkdir(parents=True, exist_ok=True)
-    for seed, split in enumerate(("train", "dev", "test", "extra")):
+    for seed, split in enumerate(SPLITS):
         rng, n = random.Random(seed), getattr(a, split)
         rows = [scenario(rng, split, i) for i in range(n)]
 

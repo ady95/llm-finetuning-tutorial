@@ -23,7 +23,7 @@ def facts(kind, **k):
 def desk(answer):
     d = Desk("http://unused", ":memory:")
 
-    def chat(model, system, text, **extra):
+    def chat(model, system, text, shots=(), **extra):
         if isinstance(answer, Exception):
             raise answer
         return "가짜 답변" if model == "base" else answer

@@ -1,0 +1,16 @@
+{
+  "split": "test",
+  "n": 301,
+  "concurrency": 8,
+  "seconds": 27.3,
+  "latency_p50": 0.686,
+  "latency_p95": 0.954,
+  "success": 92.4,
+  "decision": 96.0,
+  "wrong_approve": 0,
+  "missed_handoff": 8,
+  "error": 0,
+  "to_person": 87,
+  "questions": 26,
+  "answered_right": 22
+}

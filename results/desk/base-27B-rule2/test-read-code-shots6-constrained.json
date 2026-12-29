@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "split": "test",
+  "mode": "read",
+  "decision_by": "code",
+  "shots": 6,
+  "constrained": true,
+  "n": 301,
+  "seconds": 172.1,
+  "success": 99.7,
+  "wrong_approve": 0,
+  "missed_handoff": 0,
+  "error": 0,
+  "wrong": {
+    "days": 1,
+    "decision": 1
+  }
+}

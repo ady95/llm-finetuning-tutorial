@@ -20,7 +20,7 @@ def main():
     ap.add_argument("--teacher")
     ap.add_argument("--gpus", type=int, default=1)
     ap.add_argument("--samples", type=int, default=4)
-    ap.add_argument("--add-extra", action="store_true", help="read-reviewed에 extra의 정답을 더해 read-v2를 만든다 (11-3)")
+    ap.add_argument("--add-extra", action="store_true", help="read-reviewed에 extra의 정답을 더해 read-v2를, extra2까지 더해 read-v3를 만든다 (11-3, 11-5)")
     a = ap.parse_args()
     rows, out = load("train"), ROOT / "datasets/desk"
 
@@ -29,10 +29,14 @@ def main():
                                                    for r, t in zip(rows, answers)), encoding="utf-8")
 
     if a.add_extra:
-        base, rows = (out / "read-reviewed.jsonl").read_text(encoding="utf-8"), load("extra")
-        dump("read-v2", [answer(r["want"], "read") for r in rows], "read")
-        (out / "read-v2.jsonl").write_text(base + (out / "read-v2.jsonl").read_text(encoding="utf-8"), encoding="utf-8")
-        print("read-v2", len(base.splitlines()) + len(rows))
+        base = (out / "read-reviewed.jsonl").read_text(encoding="utf-8")
+        for name, part in (("read-v2", "extra"), ("read-v3", "extra2")):
+            if (out / f"{part}.jsonl").exists():
+                rows = load(part)
+                dump(name, [answer(r["want"], "read") for r in rows], "read")
+                base += (out / f"{name}.jsonl").read_text(encoding="utf-8")
+                (out / f"{name}.jsonl").write_text(base, encoding="utf-8")
+                print(name, len(base.splitlines()))
         return
     for mode in ("read", "judge"):
         dump(f"{mode}-gold", [answer(r["want"], mode) for r in rows], mode)

@@ -10,13 +10,14 @@ import json
 import os
 import re
 import sqlite3
+import sys
 import threading
 import urllib.request
 from datetime import date, datetime
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from desk_env import SYSTEM, decide, resolve, schema
+from desk_env import READ, SYSTEM, decide, resolve, schema
 from mask_pii import mask
 
 POLICY = (Path(__file__).resolve().parents[1] / "datasets/desk/policy.md").read_text(encoding="utf-8")
@@ -33,13 +34,14 @@ def missing(o, start):
 
 
 class Desk:
-    def __init__(self, llm, db, reader="desk", writer="base"):
+    def __init__(self, llm, db, reader="desk", writer="base", system=SYSTEM, shots=()):
+        self.system, self.shots = system, list(shots)  # 학습하지 않은 모델은 형식 설명과 예시가 필요하다
         self.llm, self.reader, self.writer, self.lock = llm, reader, writer, threading.Lock()
         self.db = sqlite3.connect(db, check_same_thread=False)
         self.db.execute("create table if not exists log(id integer primary key, at text, who text, text text, model text, facts text, decision text, reply text, waits text, closed_by text, closed_at text, result text)")
 
-    def chat(self, model, system, text, **extra):
-        body = {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": text}], "temperature": 0, "max_tokens": 200, "chat_template_kwargs": {"enable_thinking": False}, **extra}
+    def chat(self, model, system, text, shots=(), **extra):
+        body = {"model": model, "messages": [{"role": "system", "content": system}, *shots, {"role": "user", "content": text}], "temperature": 0, "max_tokens": 200, "chat_template_kwargs": {"enable_thinking": False}, **extra}
         req = urllib.request.Request(self.llm + "/chat/completions", json.dumps(body).encode(), {"Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=60) as f:
             return json.load(f)["choices"][0]["message"]["content"].strip()
@@ -48,7 +50,7 @@ class Desk:
         """글 하나를 처리한다. 오늘 날짜와 남은 연차는 글이 아니라 회사 시스템에서 받는다."""
         facts, start = None, None
         try:
-            facts = json.loads(self.chat(self.reader, SYSTEM, text, response_format={"type": "json_schema", "json_schema": {"name": "read", "schema": schema(False)}}))
+            facts = json.loads(self.chat(self.reader, self.system, text, self.shots, response_format={"type": "json_schema", "json_schema": {"name": "read", "schema": schema(False)}}))
             start = resolve(facts["when"], today)
             decision = decide(facts, start, today, left)
             reply = REPLY.get(decision) or (self.chat(self.writer, ANSWER, text) if decision == "ANSWER" else f"더 알려 주세요: {', '.join(missing(facts, start))}")
@@ -113,11 +115,19 @@ def main():
     ap.add_argument("--llm", default="http://127.0.0.1:8000/v1")
     ap.add_argument("--port", type=int, default=8080)
     ap.add_argument("--db", default="outputs/desk/desk.db")
+    ap.add_argument("--reader", default="desk", help="글을 읽을 모델의 이름. 어댑터 없이 쓰려면 base")
+    ap.add_argument("--shots", type=int, default=0, help="학습하지 않은 모델로 읽을 때 넣을 예시 수")
+    ap.add_argument("--read-policy", action="store_true", help="읽을 때도 규정 문서를 앞에 붙인다. 모든 요청의 앞부분이 길게 같아져 서버가 계산을 재사용한다 (11-5)")
     a = ap.parse_args()
+    more = {}
+    if a.shots:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "evaluation"))
+        from eval_desk import shots
+        more = {"system": SYSTEM + READ + ("\n\n[규정 문서]\n" + POLICY if a.read_policy else ""), "shots": shots(a.shots, "read")}
     keys = {r: os.getenv(f"DESK_{r.upper()}_KEY", "") for r in ("lead", "committee", "staff")}
     Path(a.db).parent.mkdir(parents=True, exist_ok=True)
     print(f"http://127.0.0.1:{a.port} 에서 기다립니다. 열쇠가 없는 역할: {[r for r, k in keys.items() if not k]}", flush=True)
-    serve(Desk(a.llm, a.db), a.port, keys).serve_forever()
+    serve(Desk(a.llm, a.db, a.reader, **more), a.port, keys).serve_forever()
 
 
 if __name__ == "__main__":
